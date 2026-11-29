@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "순창군은 군립도서관 도서관리시스템에 대한 외부 침해사고와 관련해 개인정보 유출이 확인된 정보주체에게 개별 통지하고 개인정보보호위원회에 유출 사실을 신고했다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-25",
+   "date_text": "11.25",
+   "label": "외부 침해사고 관련 경고를 계기로 도서관리시스템 긴급 점검 착수, 시스템 운영 일시 중단"
+  },
+  {
+   "date_iso": "2026-11-28",
+   "date_text": "11.28",
+   "label": "순창군, 보도자료로 유출 신고·개별 통지·조사 진행 사실 공개"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": null,
+ "notices": [],
+ "org_name": "순창군(군립도서관)",
+ "reported_date": "2026-11-28",
+ "response_text": "순창군은 11월 25일 외부 침해사고 관련 경고를 계기로 긴급 점검에 착수하고 시스템 운영을 일시 중단했다. 접속 경로 차단과 유출된 개인정보의 회수·삭제를 진행하고 있으며, 정보주체 개별 통지와 개인정보보호위원회 신고를 마쳤다. 정상 복구 시까지 도서관 홈페이지와 무인 대출·반납기 운영을 중단하고 안내데스크에서 수기 대출·반납을 제공한다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-11-28-x6c04b55e",
+ "sources": [
+  {
+   "publisher": "www.sportsseoul.com",
+   "title": "순창군립도서관 개인정보 유출 …순창군, 긴급 대응 나서",
+   "url": "https://www.sportsseoul.com/news/read/1652871"
+  },
+  {
+   "publisher": "www.newstnt.com",
+   "title": "개인정보 털린 순창군, 도서관 해킹... 사과는 군수 명의 아닌 '순창군 ...",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=731097"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "순창군 도서관 시스템 개인정보 7천여 건 유출",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725256"
+  },
+  {
+   "publisher": "www.breaknews.com",
+   "title": "순창 군립도서관 ' 개인정보 ' 유출",
+   "url": "http://www.breaknews.com/1255005"
+  },
+  {
+   "publisher": "www.news1.kr",
+   "title": "순창군립도서관 개인정보 7000여건 유출 …순창군, 대응 총력",
+   "url": "https://www.news1.kr/local/jeonbuk/6369160"
+  }
+ ],
+ "target_text": "순창군 군립도서관 도서관리시스템 이용자 (기사 기재)",
+ "title": "순창군 군립도서관 도서관리시스템 외부 침해 및 개인정보 유출",
+ "updated_at": "2026-11-29T22:52:03Z"
+}
