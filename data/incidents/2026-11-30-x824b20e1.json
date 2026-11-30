@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "퍼블로그는 30일 공지사항을 통해 외부 공격자의 불법적인 접근으로 고객 개인정보가 유출된 정황을 26일 확인했다고 밝혔다. 데이터베이스 점검 과정에서 확인했다고 설명했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-09",
+   "date_text": "11.09~11.10",
+   "label": "외부 공격자가 회원 데이터베이스에 접근해 회원정보 유출"
+  },
+  {
+   "date_iso": "2026-11-26",
+   "date_text": "11.26",
+   "label": "유출 정황 확인"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "공지사항을 통해 유출 사실 안내"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "이름·비밀번호·이메일·휴대폰 번호·기기 고유번호",
+ "leaked_items_text": "이름, 비밀번호, 이메일, 휴대폰 번호, 앱 또는 기기에 등록된 고유번호 중 일부 또는 전체가 유출됐다. 카드·계좌 등 결제 정보와 SNS 계정 비밀번호는 유출되지 않았고 주민등록번호는 보유하지 않았다고 밝혔다. (기사 기재)",
+ "notices": [],
+ "org_name": "퍼블로그",
+ "reported_date": "2026-11-30",
+ "response_text": "침입 경로와 공격자 접속을 차단하고 취약점을 점검·보완했으며, SNS 가입 회원의 코드값을 모두 변경했다. 개인정보보호위원회와 한국인터넷진흥원에 침해 사실을 신고했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-11-30-x824b20e1",
+ "sources": [
+  {
+   "publisher": "www.boannews.com",
+   "title": "온라인 사진 인화 브랜드 ‘퍼블로그’서 개인정보 유출 사고",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147635"
+  }
+ ],
+ "target_text": "온라인 포토북·사진 인화 브랜드 퍼블로그의 회원 데이터베이스 (기사 기재)",
+ "title": "퍼블로그 회원 데이터베이스 외부 침입으로 고객 개인정보 유출",
+ "updated_at": "2026-11-30T04:22:08Z"
+}

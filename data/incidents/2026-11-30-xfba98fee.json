@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한국거래소는 지난 27일 상장공시시스템에 악성코드가 삽입된 정황을 발견했고, 확인 과정에서 시스템에 등록된 개인정보 일부가 외부로 유출된 사실을 확인했다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-27",
+   "date_text": "11.27",
+   "label": "상장공시시스템에서 악성코드 삽입 정황 발견"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "한국거래소 개인정보 유출 사실 공개, 유출 138명 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 회사 전화번호",
+ "leaked_items_text": "유출된 개인정보는 이름과 회사 전화번호 등 2개 항목이다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국거래소",
+ "reported_date": "2026-11-30",
+ "response_text": "거래소는 이상 정황을 인지한 직후 외부 접근 경로를 차단하고 시스템 접속 기록을 보존했으며, 유출 당사자들에게 이메일 등으로 개별 통지하고 있다. 2차 피해 방지를 위해 출처가 불분명한 전화·문자·이메일에 응답하거나 링크를 클릭하지 말고 비밀번호를 변경할 것을 당부했다. (기사 기재)",
+ "scale_short": "138명",
+ "scale_text": "현재까지 파악된 유출 인원은 138명이다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-11-30-xfba98fee",
+ "sources": [
+  {
+   "publisher": "www.joongang.co.kr",
+   "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+   "url": "https://www.joongang.co.kr/article/25483099"
+  },
+  {
+   "publisher": "www.hankyung.com",
+   "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+   "url": "https://www.hankyung.com/article/2026113081886"
+  },
+  {
+   "publisher": "imnews.imbc.com",
+   "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
+   "url": "https://imnews.imbc.com/news/2026/econo/article/6869611_36932.html"
+  },
+  {
+   "publisher": "www.kmib.co.kr",
+   "title": "한국거래소 상장공시시스템 악성코드…138명 정보 유출",
+   "url": "https://www.kmib.co.kr/article/20261130500137"
+  },
+  {
+   "publisher": "www.todaykorea.co.kr",
+   "title": "[속보] 한국거래소, 상장공시시스템에 악성코드···138명 개인정보 유...",
+   "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409425"
+  }
+ ],
+ "target_text": "한국거래소가 운영하는 상장공시시스템에 등록된 개인정보가 대상이다. (기사 기재)",
+ "title": "한국거래소 상장공시시스템 해킹으로 138명 개인정보 유출",
+ "updated_at": "2026-11-30T04:22:09Z"
+}
