@@ -1,0 +1,69 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "크레버스는 11월 30일 홈페이지 공지를 통해 고객상담 위탁업체 메타엠의 외부 해킹 공격으로 고객센터와 통화한 일부 고객의 휴대전화번호 16건이 유출된 사실을 확인했다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-12",
+   "date_text": "11.12",
+   "label": "외부 공격자가 메타엠 서버에 침입해 상담 시스템 관리 기능에 접근, 휴대전화번호 유출(오전 6시 3분경)"
+  },
+  {
+   "date_iso": "2026-11-14",
+   "date_text": "11.14",
+   "label": "크레버스, 휴대전화번호 16건 외 다른 고객정보의 조회·반출 흔적은 확인되지 않았다고 밝힘"
+  },
+  {
+   "date_iso": "2026-11-26",
+   "date_text": "11.26",
+   "label": "에어프레미아, 메타엠 관련 유출 가능성 공지"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "크레버스, 홈페이지에 개인정보 유출 안내문 게시"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "휴대전화번호 16건",
+ "leaked_items_text": "상담원별로 저장돼 있던 마지막 통화 상대방의 휴대전화번호 16건이 유출됐다. 이름, 이메일, 학교 등 다른 개인정보가 조회되거나 반출된 흔적은 확인되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "크레버스(청담어학원·에이프릴어학원·CMS영재교육센터)",
+ "reported_date": "2026-11-30",
+ "response_text": "메타엠은 공격 경로를 차단하고 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고를 마쳤다. 크레버스는 위탁업체가 사용하던 관리자 계정을 삭제하고 신규 계정을 발급했으며, 위탁업체와의 연결 구간 접속기록 관리를 강화했다. 유출이 확인된 고객에게는 문자 등으로 개별 안내하고, 추가 사항이 확인되면 재공지할 방침이다. (기사 기재)",
+ "scale_short": "휴대전화번호 16건",
+ "scale_text": "휴대전화번호 16건이 유출됐다. (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-11-30-x67886dd1",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209861"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "메타엠 해킹 불똥 크레버스까지···고객 전화번호 16건 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028200"
+  },
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "크레버스, 위탁업체 메타엠 해킹 여파로 고객 휴대전화번호 16건 유출",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=41936"
+  },
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "위탁사 메타엠 해킹 확산···코인원에 이어 크레버스까지 연쇄 유출",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=41937"
+  },
+  {
+   "publisher": "biz.sbs.co.kr",
+   "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
+   "url": "https://biz.sbs.co.kr/article_hub/20000349807?division=NAVER"
+  }
+ ],
+ "target_text": "크레버스 고객센터와 통화한 일부 고객이다. (기사 기재)",
+ "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 고객 휴대전화번호 16건 유출",
+ "updated_at": "2026-12-01T07:26:02Z"
+}

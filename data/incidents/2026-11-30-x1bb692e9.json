@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "금융투자협회는 지난 27일부터 주말 사이 외부 해킹 공격 시도가 있었던 사실을 확인하고 30일 금융감독원에 보고했다. 시스템 전반을 점검하는 과정에서 16명의 개인정보가 유출된 사실을 확인했다. 일부 기사는 이번 공격에 인공지능(AI)이 활용된 것으로 파악됐다고 보도했다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-11-27",
+   "date_text": "11.27",
+   "label": "주말 사이 외부 해킹 공격 시도 발생(27일부터)"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "금융감독원에 해킹 내용 보고, 16명 개인정보 유출 확인"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·휴대전화·이메일·회사 전화번호",
+ "leaked_items_text": "회원사 업무 담당자의 이름, 휴대전화 번호, 이메일 주소, 회사 전화번호가 유출됐다. 주민등록번호와 비밀번호는 포함되지 않은 것으로 전해졌다 (기사 기재).",
+ "notices": [],
+ "org_name": "금융투자협회",
+ "reported_date": "2026-11-30",
+ "response_text": "금융보안원으로부터 이상 징후를 통보받은 뒤 10분 이내에 공격을 차단했고, 추가 피해를 막기 위한 보안 조치와 시스템 점검을 진행하고 있다. 금융당국의 현장점검은 아직 이뤄지지 않은 것으로 전해졌다 (기사 기재).",
+ "scale_short": "16명",
+ "scale_text": "회원사 업무 담당자 16명 (기사 기재).",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-11-30-x1bb692e9",
+ "sources": [
+  {
+   "publisher": "it.chosun.com",
+   "title": "거래소 이어 금투협·FN가이드도 해킹 피해… 개인정보 유출",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002191"
+  },
+  {
+   "publisher": "www.dt.co.kr",
+   "title": "금융권 해킹 ‘도미노’…거래소·금투협 이어 에프앤가이드도 뚫렸다",
+   "url": "https://www.dt.co.kr/article/12098075"
+  },
+  {
+   "publisher": "www.goodnews1.com",
+   "title": "증권 유관기관·기업 잇단 해킹…에프앤가이드도 유출",
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=466815"
+  },
+  {
+   "publisher": "www.sedaily.com",
+   "title": "에프앤가이드도 해킹 피해 정황…회원사 정보 유출 조사 중",
+   "url": "https://www.sedaily.com/article/20120895"
+  },
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합...",
+   "url": "https://www.yna.co.kr/view/AKR20261130075952008?input=1195m"
+  }
+ ],
+ "target_text": "회원사가 통계자료 등을 제출할 때 사용하는 업무관리시스템에 등록된 회원사 업무 담당자 (기사 기재).",
+ "title": "금융투자협회 업무관리시스템 해킹, 회원사 담당자 16명 개인정보 유출",
+ "updated_at": "2026-12-01T07:26:01Z"
+}

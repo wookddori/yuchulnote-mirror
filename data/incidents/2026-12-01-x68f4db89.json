@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "NH투자증권 시스템에 지난달 28일부터 30일까지 두 차례 비정상적인 외부 접근이 발생해 고객과 임직원 등 5102명의 정보가 유출된 사실이 확인됐다. 회사는 이상 징후 인지 직후 외부 접근을 차단하고 금융위원회와 금융감독원에 신고했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-28",
+   "date_text": "11.28",
+   "label": "첫 번째 비정상 외부 접근 발생(11.28~11.30 사이 두 차례)"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "외부 접근 발생 기간 종료"
+  },
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "금융투자업계를 통해 유출 사실 보도"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "성명·고객관리번호, 임직원 성명·사번·부서명",
+ "leaked_items_text": "고객 60명은 성명과 내부 관리용 고객관리번호, 임직원 및 협력사 직원 5042명은 성명, 사번, 부서명 등 내부 업무 관련 정보가 유출됐다. 주민등록번호, 계좌번호, 연락처는 유출되지 않았고 핵심 업무시스템 침해도 없었다고 회사 측은 설명했다. (기사 기재)",
+ "notices": [],
+ "org_name": "NH투자증권",
+ "reported_date": "2026-12-01",
+ "response_text": "외부 접근을 차단하고 금융위원회와 금융감독원에 신고했으며, 외부 연계 시스템 보안 상태를 점검하고 접근 통제와 이상 징후 탐지·차단 체계를 강화하고 있다. 정보가 유출된 고객에게 개별 안내를 진행하며, 일부 조회 서비스 이용이 일시적으로 제한될 수 있다. 현재까지 금전적 피해나 2차 피해는 접수되지 않았다. (기사 기재)",
+ "scale_short": "총 5102명(고객 60명, 임직원 등 5042명)",
+ "scale_text": "고객 60명과 임직원·협력사 직원 5042명 등 총 5102명 (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-01-x68f4db89",
+ "sources": [
+  {
+   "publisher": "www.jasm.co.kr",
+   "title": "NH투자증권, 외부 해킹… 고객 ·임직원 5102명 정보 유출",
+   "url": "https://www.jasm.co.kr/news/view/327032/?sc=Naver"
+  },
+  {
+   "publisher": "www.shinailbo.co.kr",
+   "title": "NH투자증권도 뚫렸다…이용자·임직원 등 5102명 정보 유출",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089851"
+  },
+  {
+   "publisher": "www.hankyung.com",
+   "title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
+   "url": "https://www.hankyung.com/article/2026120115187"
+  },
+  {
+   "publisher": "www.mk.co.kr",
+   "title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
+   "url": "https://www.mk.co.kr/article/12222617"
+  },
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+   "url": "https://www.yna.co.kr/view/AKR20261201098800008?input=1195m"
+  }
+ ],
+ "target_text": "NH투자증권 고객 60명, 임직원 및 협력사 직원 5042명 (기사 기재)",
+ "title": "NH투자증권 외부 해킹으로 고객·임직원 등 5102명 정보 유출",
+ "updated_at": "2026-12-01T07:26:03Z"
+}

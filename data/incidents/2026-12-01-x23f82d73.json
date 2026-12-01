@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "에프앤가이드는 11월 29일 와이즈리포트 등 4개 웹서비스에서 외부의 비정상적인 접근을 확인했고, 12월 1일 보도에서 회원 개인정보가 유출됐다고 밝혔다고 전해졌다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-11-29",
+   "date_text": "11.29",
+   "label": "외부의 비정상적인 접근 확인"
+  },
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "회원 개인정보 유출 사실 및 조사 진행 보도"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "회원 개인정보(구체 항목 조사 중)",
+ "leaked_items_text": "회원 개인정보가 유출됐으며, 구체적인 유출 항목은 조사 중이다 (기사 기재).",
+ "notices": [],
+ "org_name": "에프앤가이드",
+ "reported_date": "2026-12-01",
+ "response_text": "사고 인지 후 긴급 보안 조치를 실시했고, 해당 서비스는 현재 정상 운영 중이다. 유출 항목, 규모, 침해 경위는 외부 보안 전문기관과 조사하고 있다 (기사 기재).",
+ "scale_short": "규모 조사 중",
+ "scale_text": "구체적인 유출 규모는 조사 중이다 (기사 기재).",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-01-x23f82d73",
+ "sources": [
+  {
+   "publisher": "news.dealsitetv.com",
+   "title": "거래소·금투협도 털렸다…업계 해킹 피해 확산",
+   "url": "https://news.dealsitetv.com/articles/179435"
+  },
+  {
+   "publisher": "www.dailybrief.co.kr",
+   "title": "거래소-금투협-에프앤가이드 해킹...\"자본시장은 해킹 공포\"",
+   "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7462"
+  },
+  {
+   "publisher": "www.newsquest.co.kr",
+   "title": "금융권 해킹 '도미노'…거래소·금투협 이어 에프앤가이드까지",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306209"
+  },
+  {
+   "publisher": "news.einfomax.co.kr",
+   "title": "금융 정보 업체까지 뚫렸다…거래소·금투협 이어 에프앤가이드도 연쇄 해...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447369"
+  }
+ ],
+ "target_text": "법인 고객이 아닌 개인 고객이 이용하는 웹서비스 4개이며, 와이즈리포트는 증권사 등의 기업·산업 분석 보고서를 모아 제공하는 개인투자자용 유료 서비스다 (기사 기재).",
+ "title": "에프앤가이드 와이즈리포트 등 개인 고객용 웹서비스 외부 비정상 접근 확인",
+ "updated_at": "2026-12-01T07:26:03Z"
+}

@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "계명대학교 학사모바일 서버에 외부의 비정상적인 접근이 발생해 구성원 개인정보 2만여 건이 유출됐다. 대학은 27일 오후 5시 30분께 내부 보안 점검 과정에서 유출 정황을 확인했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-27",
+   "date_text": "11.27",
+   "label": "내부 보안 점검 과정에서 유출 정황 확인(오후 5시 30분께)"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "학번·사번, 생년월일, 일부 성명·성별·암호화 주민번호",
+ "leaked_items_text": "학번·사번, 생년월일이 포함됐다. 일부 자료에는 성명, 성별, 암호화된 주민등록번호도 포함됐다. 주민등록번호 복호화에 필요한 키는 유출되지 않았다고 대학이 밝혔다. (기사 기재)",
+ "notices": [],
+ "org_name": "계명대학교",
+ "reported_date": "2026-11-30",
+ "response_text": "침해 정황이 확인된 시스템 2대를 외부망에서 분리하고 해외 IP 접속을 차단했으며 정보보호시스템 정책을 강화했다. 개인정보보호위원회, 한국인터넷진흥원, 교육부 사이버안전센터에 신고하고 조사를 의뢰했다. 교내 주요 정보시스템을 점검하며 추가 유출 여부와 범위를 확인하고 있다. 유출 또는 유출 의심 대상자에게 문자로 개별 통지하고 홈페이지에서 유출 여부를 확인할 수 있도록 했다. (기사 기재)",
+ "scale_short": "2만여 건",
+ "scale_text": "개인정보 2만여 건 (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-11-30-xe8a3f8f1",
+ "sources": [
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726589"
+  },
+  {
+   "publisher": "www.vegannews.co.kr",
+   "title": "계명대 학사모바일 서버 침해… 개인정보 2만여 건 유출",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=414109"
+  },
+  {
+   "publisher": "www.tbc.co.kr",
+   "title": "계명대서도 졸업생 포함 2만 명 정보 유출",
+   "url": "https://www.tbc.co.kr/news/view?id=213963&pno=20261130150021AE09343"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726392"
+  }
+ ],
+ "target_text": "계명대학교 구성원 (기사 기재)",
+ "title": "계명대학교 학사모바일 서버 해킹으로 구성원 개인정보 2만여 건 유출",
+ "updated_at": "2026-12-01T07:26:03Z"
+}
