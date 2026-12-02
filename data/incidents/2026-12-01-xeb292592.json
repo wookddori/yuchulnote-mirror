@@ -1,0 +1,59 @@
+{
+ "category": "misconfig",
+ "confirmed_date": null,
+ "confirmed_text": "법무부가 지난해 3월부터 올해 10월까지 홈페이지에 게시한 2020~2021년 가석방심사위원회 회의록 18건에서 개인정보가 노출된 것으로 확인되었다. 개인정보를 완전히 삭제하지 않고 검은색 사각형으로 덮는 방식으로 비실명화 조치를 하여, 문서 내용을 복사하거나 인공지능(AI)을 활용하면 가려진 정보를 확인할 수 있었다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": null,
+   "date_text": "2025.03",
+   "label": "법무부 홈페이지에 가석방심사위원회 회의록 게시 시작"
+  },
+  {
+   "date_iso": null,
+   "date_text": "2026.10",
+   "label": "해당 회의록 게시 기간 종료"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "게시물 18건 삭제 후 보호 조치를 보완해 재게시"
+  },
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "507명 개인정보 노출 사실 보도"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "수형자 이름·병력·범죄 동기·수형생활 태도",
+ "leaked_items_text": "수형자의 이름, 병력, 범죄 동기, 수형생활 태도 등이 노출되었다. (기사 기재)",
+ "notices": [],
+ "org_name": "법무부",
+ "reported_date": "2026-12-01",
+ "response_text": "법무부는 문제를 확인한 뒤 해당 게시물 18건을 모두 삭제하고, 개인정보 보호 조치를 보완해 전날 홈페이지에 다시 게시했다. 개인정보 노출에 대해 사과하고 해당 수형자 통지와 관계기관 신고 등 후속 조치를 진행할 방침이며, 문서 처리 방식을 개선하고 게시 전 검증 절차를 강화하기로 했다. (기사 기재)",
+ "scale_short": "수형자 507명",
+ "scale_text": "법무부 전수점검 결과 중복 인원을 제외하고 총 507명의 개인정보가 노출되었다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-01-xeb292592",
+ "sources": [
+  {
+   "publisher": "www.seoul.co.kr",
+   "title": "이재용 심사 내역까지… 가석방 회의록 정보 유출",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/02/20261202012005?wlog_tag3=naver"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "[단독] 이재용, 이중근까지…가석방 심사 500여 명 개인정보 노출 위험...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727639"
+  },
+  {
+   "publisher": "www.newspim.com",
+   "title": "법무부 가석방 회의록서 개인정보 유출 …이재용·이중근 등 총 507명",
+   "url": "https://www.newspim.com/news/view/20261201001378"
+  }
+ ],
+ "target_text": "가석방심사위원회 회의록에 기재된 수형자 507명(중복 인원 제외)이다. (기사 기재)",
+ "title": "법무부 가석방심사위원회 회의록 공개 과정에서 수형자 507명 개인정보 노출",
+ "updated_at": "2026-12-02T03:17:37Z"
+}

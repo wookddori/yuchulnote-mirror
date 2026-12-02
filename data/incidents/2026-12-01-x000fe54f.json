@@ -1,0 +1,69 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한화생명은 11월 30일 오전 11시경 다이렉트 홈페이지에서 외부의 비인가 접근을 감지했고, 같은 날 오후 5시 개인정보 유출을 확인해 12월 1일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "오전 11시경 다이렉트 홈페이지 비인가 접근 감지"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "오후 5시 정보 유출 확인"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "오후 7시 다이렉트 홈페이지 접속 중단, 관련 IP 차단"
+  },
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "한화생명 사고 발표, 점검은 오후 7시까지 진행 예정"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 생년월일, 주소, 성별 등",
+ "leaked_items_text": "유출된 항목은 이름, 생년월일, 주소, 성별 등이다. 추가 조사 결과에 따라 피해 인원과 유출 항목이 달라질 수 있다고 기사에 적혀 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "한화생명",
+ "reported_date": "2026-12-01",
+ "response_text": "공격에 사용된 인터넷주소(IP)를 차단했고 11월 30일 오후 7시부터 다이렉트 홈페이지 운영을 중단해 점검 중이다. 사고 경위와 추가 피해 여부를 조사하고 있으며 관계기관과 협조하고 있다. (기사 기재)",
+ "scale_short": "고객 169명·설계사 119명 등 총 288명",
+ "scale_text": "고객 169명과 보험설계사 119명 등 총 288명의 개인정보가 유출된 것으로 확인됐다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-01-x000fe54f",
+ "sources": [
+  {
+   "publisher": "sports.hankooki.com",
+   "title": "한화생명 다이렉트 해킹…고객 169명·설계사 119명 정보 유출",
+   "url": "https://sports.hankooki.com/news/articleView.html?idxno=6944513"
+  },
+  {
+   "publisher": "www.insnews.co.kr",
+   "title": "한화생명, 외부 공격으로 해킹 사고… \"재발 방지 최선\"",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94165"
+  },
+  {
+   "publisher": "www.delighti.co.kr",
+   "title": "한화생명 다이렉트 홈페이지 해킹…고객·설계사 288명 개인정보 유출",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126016"
+  },
+  {
+   "publisher": "www.1conomynews.co.kr",
+   "title": "한화생명도 뚫렸다…고객·설계사 288명 개인정보 유출",
+   "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51745"
+  },
+  {
+   "publisher": "www.newstomato.com",
+   "title": "한화생명, 고객·설계사 288명 개인정보 유출",
+   "url": "http://www.newstomato.com/ReadNews.aspx?inflow=N&no=1322628"
+  }
+ ],
+ "target_text": "한화생명 다이렉트 홈페이지 이용 고객 169명과 보험설계사 119명이다. (기사 기재)",
+ "title": "한화생명 다이렉트 홈페이지 외부 비인가 접근으로 고객·보험설계사 288명 개인정보 유출",
+ "updated_at": "2026-12-02T03:17:36Z"
+}
