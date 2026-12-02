@@ -1,6 +1,6 @@
 {
- "content_hash": "6bec7695f32c64b4474c78271602a4f61a3e4304fb234c1b38d87114b47321bf",
- "incident_count": 437,
+ "content_hash": "e4942cc636c2f0896ac4508f133f9c8208be97ed890a5d596b1315089ad4c4dc",
+ "incident_count": 439,
  "last_checked_at": "2026-12-02T05:00:00Z",
  "schema_version": 1,
  "sector_counts": {
@@ -11,7 +11,7 @@
   "leisure": 43,
   "medical": 20,
   "public": 77,
-  "service": 90
+  "service": 92
  },
  "target": "public"
 }
