@@ -3,6 +3,104 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "서브원이 11월 14일 공식 홈페이지에 게시한 안내문에 따르면 외부 공격자가 11월 10일경 회사 경영지원 시스템에 비인가 접근했고, 회사는 11월 12일 유출 사실을 인지했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-10",
+     "date_text": "11.10",
+     "label": "외부 공격자가 경영지원 시스템에 비인가 접근(추정 시점 '경'으로 표기)"
+    },
+    {
+     "date_iso": "2026-11-12",
+     "date_text": "11.12",
+     "label": "서브원, 개인정보 유출 사실 인지"
+    },
+    {
+     "date_iso": "2026-11-14",
+     "date_text": "11.14",
+     "label": "공식 홈페이지에 개인정보 유출 안내문 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명·이메일·생년월일·사번·SSO 계정정보 등",
+   "leaked_items_text": "성명, 아이디, 이메일, 생년월일, 사무실 주소와 전화번호, 암호화된 통합인증(SSO) 계정 정보, 사번, 소속, 직급, 휴대전화번호이며 정보주체별로 유출 항목에 차이가 있다. 주민등록번호, 신용카드정보, 결제정보, 여권번호는 유출되지 않았다고 회사가 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "서브원(SERVEONE)",
+   "reported_date": "2026-12-03",
+   "response_text": "서브원은 사고 인지 후 공격에 사용된 IP를 차단하고 탈취된 접근 권한을 취소했으며, 침해 시스템의 서비스를 중단했다. 서버 접근 통제와 권한 관리를 강화하고 위협 탐지 도구를 설치했으며 관계기관에 신고했다. 유출된 인증정보가 실제 계정 탈취에 사용됐는지는 확인되지 않았다. (기사 기재)",
+   "scale_short": "전체 피해 인원 미공개",
+   "scale_text": "공개된 공지에는 전체 피해 인원과 피해 고객사·협력사 수가 명시되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-03-x7ce20a44",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209913"
+    }
+   ],
+   "target_text": "서브원 직원과 일부 고객사 및 협력사 임직원 (기사 기재)",
+   "title": "서브원, 외부 해킹으로 직원·고객사·협력사 임직원 개인정보 유출",
+   "updated_at": "2026-12-03T07:36:58Z"
+  },
+  {
+   "category": "unknown",
+   "confirmed_date": null,
+   "confirmed_text": "레진엔터테인먼트는 11월 30일 레진코믹스 회원 개인정보 유출 정황을 확인하고 긴급 대응조치를 취한 뒤 관계기관에 신고했다고 밝혔다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-30",
+     "date_text": "11.30",
+     "label": "레진엔터테인먼트, 유출 정황 확인 및 긴급 대응조치·관계기관 신고"
+    },
+    {
+     "date_iso": "2026-12-03",
+     "date_text": "12.03",
+     "label": "레진코믹스 개인정보 유출 사고 안내 공지 및 보도"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "ID·생년월일·암호화된 이름·연락처·환불계좌·문의이력",
+   "leaked_items_text": "ID, 생년월일, 암호화된 상태로 저장된 이름·전화번호·주소·환불계좌정보, 문의(고객센터) 이력이 유출 또는 유출 가능성이 확인됐다. 비밀번호는 유출되지 않았다 (기사 기재)",
+   "notices": [],
+   "org_name": "레진엔터테인먼트(레진코믹스)",
+   "reported_date": "2026-12-03",
+   "response_text": "사고 인지 즉시 취약점 점검과 보완 조치를 시행하고 관계기관에 신고했다. 유출 가능성이 있는 고객에게 등록된 이메일로 항목별 내용을 개별 통지할 예정이며, 사칭 전화·문자·이메일과 출처 불분명한 링크에 주의하도록 안내했다 (기사 기재)",
+   "scale_short": null,
+   "scale_text": "전체 유출 규모는 기사에 기재되지 않았다 (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-03-x0036b6d1",
+   "sources": [
+    {
+     "publisher": "www.stoo.com",
+     "title": "레진코믹스, 이용자 개인정보 유출 \"긴급 대응조치\" [공식]",
+     "url": "http://www.stoo.com/article.php?aid=110196082308"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "레진코믹스,고객센터 상담 내역 유출 사고 인정",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028361"
+    },
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209920"
+    },
+    {
+     "publisher": "www.hankyung.com",
+     "title": "레진엔터테인먼트, 324만 건 고객 정보 유출 …개보위 자진 신고",
+     "url": "https://www.hankyung.com/article/202612036488i"
+    }
+   ],
+   "target_text": "2024년 6월 이전 레진코믹스 회원정보이며, 2024년 7월 이후 가입 고객은 해당되지 않는다 (기사 기재)",
+   "title": "레진코믹스 회원 개인정보 유출 정황 확인",
+   "updated_at": "2026-12-03T07:36:59Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "운영사 링크허브에 따르면 외부 공격자가 11월 25일부터 29일까지 아만다 관리자 기능의 보안 취약점을 악용해 회원정보에 불법 접근했고, 회사는 11월 30일 유출 사실을 파악했다. (기사 기재)",
    "events": [
     {
@@ -45,6 +143,70 @@
    "updated_at": "2026-12-02T05:32:22Z"
   },
   {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "메타엠은 11월 12일 오전 6시 3분 고객상담 서비스 장애를 계기로 이상 징후를 인지했다. 이후 조사에서 외부 공격자의 불법 접근과 일부 고객상담 시스템에 저장된 전화번호, 상담 대화 등이 무단 조회되거나 외부로 반출된 정황을 확인했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-04",
+     "date_text": "11.04",
+     "label": "에어프레미아 공지 기준, 메타엠 상담 시스템에 대한 외부 불법 접근 시작 추정"
+    },
+    {
+     "date_iso": "2026-11-12",
+     "date_text": "11.12",
+     "label": "메타엠, 고객상담 서비스 장애를 계기로 이상 징후 인지"
+    },
+    {
+     "date_iso": "2026-11-13",
+     "date_text": "11.13",
+     "label": "메타엠, 한국인터넷진흥원에 신고"
+    },
+    {
+     "date_iso": "2026-11-14",
+     "date_text": "11.14",
+     "label": "메타엠, 홈페이지에 개인정보 유출 및 유출 가능성 공지"
+    },
+    {
+     "date_iso": "2026-11-23",
+     "date_text": "11.23",
+     "label": "메타엠, 에어프레미아에 서버 접속 기록 부재 통보"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "삼성화재, 고객 휴대전화번호 18건 유출 확인 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "전화번호, 상담 대화·통화 녹음 등",
+   "leaked_items_text": "전화번호, 상담 대화 등이 무단 조회되거나 반출된 정황이 확인됐다. 삼성화재는 고객 휴대전화번호 18건, 번개장터는 전화번호 49건(휴대전화번호 47건, 유선전화번호 2건), 메가MGC커피는 고객 30명의 휴대전화번호 유출을 확인했다. 에어프레미아는 이름, 전화번호, 상담 내용, 통화 녹음 등의 유출 가능성이 확인됐고 실제 유출 여부는 미확정이다. (기사 기재)",
+   "notices": [],
+   "org_name": "메타엠(METAM)",
+   "reported_date": "2026-12-02",
+   "response_text": "메타엠은 11월 13일 오전 3시 44분 한국인터넷진흥원에 신고했고 14일 홈페이지에 개인정보 유출 및 유출 가능성을 공지했다. 메타엠은 11월 23일 에어프레미아에 일부 서버의 접속 기록이 없어 공격자의 데이터 접근 여부를 확인할 수 없다고 통보했고, 에어프레미아는 원인과 정밀 조사 결과의 서면 제출을 요구했다. 삼성화재는 12월 2일 유출 사실을 확인했다고 밝혔으며, 메타엠은 초기에 유출이 없다고 통보했으나 자체 디지털 포렌식 조사에서 유출을 확인했다. (기사 기재)",
+   "scale_short": "고객사 10여 곳 신고, 전체 규모 미확정",
+   "scale_text": "11월 20일 기준 개인정보 유출 신고와 관련된 고객사는 10여 곳이다. 삼성화재 고객 18명(휴대전화번호 18건), 번개장터 49건, 메가MGC커피 고객 30명이며, 코인원은 세부 항목별 피해 범위를 추가 확인해야 하는 상태이고 에어프레미아는 서버 2대의 접속 기록이 없어 유출 여부를 확인할 수 없다. 전체 피해 규모는 확정되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-02-xab700825",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912"
+    },
+    {
+     "publisher": "www.news1.kr",
+     "title": "미래에셋부터 삼성화재까지 털렸다…외부 수탁업체가 '보안 취약고리'",
+     "url": "https://www.news1.kr/finance/insurance-card/6373851"
+    }
+   ],
+   "target_text": "고객상담 서비스 전문기업 메타엠의 고객상담 시스템과 이를 이용하는 고객사의 고객이다. 메타엠은 약 150개 기업의 200여 곳 고객센터 업무를 대행하는 업체로 알려졌다. (기사 기재)",
+   "title": "메타엠 고객상담 시스템 해킹, 고객사 개인정보 유출 확산",
+   "updated_at": "2026-12-03T07:36:58Z"
+  },
+  {
    "category": "hacking",
    "confirmed_date": null,
    "confirmed_text": "카카오VX는 12월 1일 개인정보 유출 통지문을 통해 브이엑스몰 시스템에 외부 비인가자의 무단 접속이 발생했으며 일부 고객의 주문정보가 조회된 사실을 확인했다고 밝혔다. 회사는 11월 30일 침해 사실을 인지했다. (기사 기재)",
@@ -82,6 +244,369 @@
    "target_text": "카카오VX가 운영하는 골프용품 온라인 쇼핑몰 브이엑스몰(VX-MALL)의 고객이다. (기사 기재)",
    "title": "카카오VX 골프용품 쇼핑몰 브이엑스몰 해킹, 고객 주문정보 유출",
    "updated_at": "2026-12-02T05:32:22Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "교육부의 해킹 피해 조사 대상 대학 31곳 가운데 18곳에서 총 6만 8644개 계정의 개인정보 유출이 집계됐다. 국민의힘 의원이 교육부로부터 제출받은 자료로 12월 2일 공개됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "국민의힘 의원이 교육부 제출 자료를 통해 대학별 개인정보 유출 현황 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "학번·사번, 이름, 휴대전화, 생년월일, 일부 주민번호",
+   "leaked_items_text": "학번·사번, 이름, 휴대전화 번호, 생년월일이 유출됐다. 연구비관리시스템에서 유출된 500건 중 448건에는 생년월일 여섯 자리가 포함됐고, 교직원 회계시스템에서는 주민등록번호와 외국인등록번호가 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "대학 정보시스템 해킹 피해 31개 대학(교육부 조사)",
+   "reported_date": "2026-12-02",
+   "response_text": "부산대는 유출 정보에 전화번호나 주민등록번호 등 주요 개인정보는 포함돼 있지 않다고 밝혔다. 해당 의원은 교육부와 수사당국에 해킹 공격 근원지를 파악하고 결과를 보고할 것을 요구했다. (기사 기재)",
+   "scale_short": "18개 대학 6만 8644개 계정",
+   "scale_text": "18개 대학 총 6만 8644개 계정이다. 인제대 2만 4011개, 부산대 1만 2170개, 충남대 7331개, 용인대 2088개, 동의대 1402개, 숙명여대 1284개, 강원대 824개, 인천대 500개, 순천제일대 456개, 춘해보건대 430개로 기재됐다. 부산대는 1만 2170개가 중복 제거 전 수치이며 중복을 제거하면 500여 건이라고 밝혔다. (기사 기재)",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-02-x9d2c9927",
+   "sources": [
+    {
+     "publisher": "www.busan.com",
+     "title": "부산·인제대 3만 6100개 개인정보 유출",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026120218042969203"
+    },
+    {
+     "publisher": "mbn.mk.co.kr",
+     "title": "주진우 \"부산대 등 대학서 6만 8,644개 계정 유출 …악용될 위험 커\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234232"
+    },
+    {
+     "publisher": "pk.newdaily.co.kr",
+     "title": "주진우 \"대학 18곳서 6만8000여 계정 유출 \"… 대학가 해킹 비상",
+     "url": "https://pk.newdaily.co.kr/site/data/html/2026/12/02/2026120250298.html"
+    },
+    {
+     "publisher": "news.tvchosun.com",
+     "title": "주진우 \"대학가 대규모 해킹 공격까지 당해…6만8000개 개인정보 유출 \"",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290228.html"
+    },
+    {
+     "publisher": "www.newdaily.co.kr",
+     "title": "전국 대학 18곳서 6만8644개 계정 개인정보 유출 … 주민등록번호까지 ...",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250291.html"
+    }
+   ],
+   "target_text": "대학 정보시스템으로, 학생용 온라인 수업 사이트, 연구비관리시스템, 교직원용 회계시스템이 포함됐다. (기사 기재)",
+   "title": "대학 정보시스템 해킹, 조사 대상 31곳 중 18곳서 6만 8644개 계정 개인정보 유출",
+   "updated_at": "2026-12-03T07:36:57Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "엔씨 다이노스는 11월 29일 발생한 비인가 접근을 12월 1일 확인했다. 비인가자가 구단 홈페이지 서비스의 유출된 접속 키를 이용해 시스템에 접근하면서 고객 개인정보가 유출됐다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-11-29",
+     "date_text": "11.29",
+     "label": "비인가 접근 발생"
+    },
+    {
+     "date_iso": "2026-12-01",
+     "date_text": "12.01",
+     "label": "유출 확인, 유출된 접속 키와 불법 접근 IP 차단"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "구단 공식 사과문 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "아이디·이름·연락처·주소·CI·DI 등",
+   "leaked_items_text": "아이디, 이름, 일방향 암호화된 비밀번호, 성별, 생년월일, 휴대전화번호, 이메일, 주소, 연계정보(CI), 중복가입확인정보(DI)가 유출됐다. 만 14세 미만 아동은 법정대리인의 CI·DI도 포함됐다. 고객에 따라 유출 항목은 다를 수 있다 (기사 기재).",
+   "notices": [],
+   "org_name": "엔씨 다이노스",
+   "reported_date": "2026-12-02",
+   "response_text": "구단은 유출된 접속 키와 불법 접근 IP를 차단하고 개인정보보호위원회와 한국인터넷진흥원에 신고했다. 추가 피해 여부를 확인하고 관계 기관 조사에 협조 중이며, 접속 키가 외부로 유출된 세부 경위를 조사하고 있다. 이용자에게 2차 피해에 유의하고 구단 홈페이지 비밀번호를 변경하도록 안내했다 (기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "leisure",
+   "sector_tags": [],
+   "slug": "2026-12-02-x738755d8",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "엔씨 다이노스 개인정보 유출 , CI·DI·아동 법정대리인 정보 포함",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028338"
+    }
+   ],
+   "target_text": "엔씨 다이노스 구단 홈페이지 고객 (기사 기재).",
+   "title": "엔씨 다이노스 구단 홈페이지 접속 키 유출에 따른 비인가 접근, 고객 개인정보 유출",
+   "updated_at": "2026-12-03T07:36:59Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "교육부가 국민의힘 의원에게 제출한 대학별 개인정보 유출 현황에서, 해킹 피해 조사 대상 31개 대학 중 18개 대학에서 총 6만8천644개 계정의 개인정보 유출이 확인됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "교육부 제출 대학별 개인정보 유출 현황 분석 결과 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "학번·사번, 이름, 연락처, 생년월일, 주민등록번호 등",
+   "leaked_items_text": "학번·사번, 이름, 연락처(휴대전화 번호), 생년월일, 주민등록번호, 외국인등록번호 등이 유출된 것으로 나타났다. 연구비 관리시스템 유출 500건 중 448건에는 생년월일 여섯 자리가 담겼다. (기사 기재)",
+   "notices": [],
+   "org_name": "대학 정보시스템 해킹 피해 조사 대상 31개 대학",
+   "reported_date": "2026-12-02",
+   "response_text": null,
+   "scale_short": "18개 대학 6만8천644개 계정",
+   "scale_text": "18개 대학에서 총 6만8천644개 계정이 유출됐다. 인제대 2만4천11개, 부산대 1만2천170개, 충남대 7천331개 순이며 이 3개 대학이 4만3천512개 계정이다. 이 밖에 용인대 2천88개, 동의대 1천402개, 숙명여대 1천284개, 강원대 824개, 인천대 500개, 순천제일대 456개, 춘해보건대 430개로 확인됐다. (기사 기재)",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-02-x65556f4e",
+   "sources": [
+    {
+     "publisher": "www.kookje.co.kr",
+     "title": "“부산대도 뚫렸다”…해킹 유출 계정 1만 2170개, 전국 2위",
+     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.99099000613"
+    },
+    {
+     "publisher": "www.yna.co.kr",
+     "title": "국힘 주진우 \"부산대 등 대학 18곳서 6만8천개 계정 정보 유출 \"",
+     "url": "https://www.yna.co.kr/view/AKR20261202121300001?input=1195m"
+    }
+   ],
+   "target_text": "대학 정보시스템 해킹 피해 조사 대상 31개 대학 중 18개 대학이며, 학생 수업용 사이트와 교직원용 연구비·회계 관리시스템이 포함됐다. (기사 기재)",
+   "title": "대학 정보시스템 해킹, 조사 대상 31곳 중 18곳에서 6만8천644개 계정 유출 확인",
+   "updated_at": "2026-12-03T07:36:58Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "삼성화재는 상담업무 위탁업체인 메타엠의 시스템 해킹으로 고객 18명의 휴대전화번호가 유출된 사실을 확인했다고 2일 밝혔다. 메타엠은 당초 삼성화재 고객정보가 유출되지 않은 것으로 파악해 전달했으나, 이후 자체 디지털 포렌식 조사에서 일부 고객의 개인정보 유출 사실이 확인됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-12",
+     "date_text": "11.12",
+     "label": "메타엠, 고객 상담 시스템에 대한 외부 해킹 공격 인지"
+    },
+    {
+     "date_iso": "2026-11-13",
+     "date_text": "11.13",
+     "label": "메타엠, 한국인터넷진흥원·개인정보보호위원회에 신고"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "삼성화재, 고객 18명 휴대전화번호 유출 확인 및 한국인터넷진흥원 신고"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "휴대전화번호 18건",
+   "leaked_items_text": "휴대전화번호 18건이며, 이외에 추가로 유출된 고객정보는 없는 것으로 파악됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "삼성화재",
+   "reported_date": "2026-12-02",
+   "response_text": "메타엠은 지난달 12일 외부 해킹 공격을 인지하고 이튿날 한국인터넷진흥원과 개인정보보호위원회에 신고했다. 삼성화재는 2일 유출 사실을 확인한 직후 한국인터넷진흥원에 신고했으며, 유출 대상 고객에게 개별 안내할 예정이다. 추가 피해 여부를 확인하고 위탁업체에 대한 정보보호 관리·감독을 강화하겠다고 밝혔다. (기사 기재)",
+   "scale_short": "고객 18명",
+   "scale_text": "고객 18명, 휴대전화번호 18건 (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-02-x4cb6d4be",
+   "sources": [
+    {
+     "publisher": "digitalchosun.dizzo.com",
+     "title": "삼성화재도 고객 정보 유출 … 상담 위탁업체 해킹에 18명 피해",
+     "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280216.html"
+    },
+    {
+     "publisher": "www.ytn.co.kr",
+     "title": "삼성화재, 위탁업체 해킹에 고객 18명 정보 유출",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612021812115385"
+    },
+    {
+     "publisher": "www.ntoday.co.kr",
+     "title": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
+     "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131325"
+    },
+    {
+     "publisher": "www.thepublic.kr",
+     "title": "삼성화재, 위탁업체 해킹에 고객 휴대전화번호 18건 유출",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329582"
+    },
+    {
+     "publisher": "www.pointdaily.co.kr",
+     "title": "삼성화재, 위탁사 해킹 사고로 고객 전화번호 18건 유출",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328449"
+    }
+   ],
+   "target_text": "삼성화재 고객 중 일부 고객 18명 (기사 기재)",
+   "title": "삼성화재 고객 상담 위탁업체 메타엠 해킹으로 고객 휴대전화번호 18건 유출",
+   "updated_at": "2026-12-03T07:36:57Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "인천대는 11월 중순 연구비 관리시스템 운영사로부터 해킹에 따른 개인정보 유출 사실을 통보받았고, 피해 규모를 조사해 500개 계정의 개인정보가 유출된 사실을 확인했다. 외부 운영사가 개발·배포한 연구비 관리 프로그램의 보안 취약점을 노린 해킹 공격으로 파악했으며, 해당 프로그램을 사용하는 다른 대학들도 동시에 피해를 입은 것으로 나타났다(기사 기재).",
+   "events": [
+    {
+     "date_iso": null,
+     "date_text": "11월 중순",
+     "label": "연구비 관리시스템 운영사로부터 해킹에 따른 유출 통보를 받음"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "인천대가 500개 계정 개인정보 유출 사실을 밝힘"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "성명, 학번·사번",
+   "leaked_items_text": "연구비 관리시스템 이용자의 성명, 학번·사번이 유출됐다. 연락처, 생년월일, 주민등록번호 등은 유출되지 않았다(기사 기재).",
+   "notices": [],
+   "org_name": "인천대학교",
+   "reported_date": "2026-12-02",
+   "response_text": "인천대는 인지 직후 해당 시스템을 차단하고 관계기관에 신고했으며 피해 대상자에게 개별 통지를 마쳤다. 서버를 교체하고 보안 취약점을 개선한 뒤 학내망에 한해 시스템 운영을 재개했고, 현재 외부 접속은 차단한 채 상시 모니터링을 하고 있다. 재발 방지를 위해 일회용 비밀번호(OTP) 2차 인증 도입, 외부 보안 전문업체의 취약점 점검, 서버의 기능별 분리를 추진할 방침이다(기사 기재).",
+   "scale_short": "500개 계정(500건)",
+   "scale_text": "500개 계정의 개인정보 500건(기사 기재).",
+   "sector": "education",
+   "sector_tags": [],
+   "slug": "2026-12-02-x381f2236",
+   "sources": [
+    {
+     "publisher": "www.kyeonggi.com",
+     "title": "인천대 학생·교직원 개인정보 500건 유출 …연구비 관리시스템 해킹",
+     "url": "https://www.kyeonggi.com/article/20261202580521"
+    }
+   ],
+   "target_text": "연구비 관리시스템을 이용하는 인천대 학생과 교직원 등(기사 기재).",
+   "title": "인천대학교 연구비 관리시스템 운영사 해킹으로 개인정보 500건 유출",
+   "updated_at": "2026-12-03T07:36:59Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "티오더는 지난달 29일 신원 미상의 외부 공격자가 일부 시스템에 불법 접근해 정보를 조회·반출한 사실을 같은 날 인지했고, 2일 홈페이지 사과문과 개별 안내로 알렸다. 주민등록번호 등 고유식별정보 유출은 확인되지 않았다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-29",
+     "date_text": "11.29",
+     "label": "외부 공격자의 불법 접근 확인 및 침입 경로 차단"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "홈페이지 사과문 게시 및 개별 안내, KISA·개인정보보호위원회 신고 완료 보도"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "점주 사업자번호·계정 정보, 고객 휴대전화번호·이용 매장·일시",
+   "leaked_items_text": "점주는 매장명, 대표자명, 사업자등록번호, 매장 계정 아이디·비밀번호, 계약 상태·기간·약정 개월 수·계약금액·월 납부금액 등 계약 정보가 유출됐다. 일부 매장은 계좌번호, 매장 주소, 이메일 주소, 휴대전화번호, 매니저 이름·연락처도 유출됐다. 이용 고객은 휴대전화번호, 이용 매장명, 테이블 번호, 이용 일시가 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "티오더",
+   "reported_date": "2026-12-02",
+   "response_text": "티오더는 인지 직후 침입 경로를 차단하고 관리자 계정 비밀번호와 인증 정보를 교체했으며, 사고가 발생한 시스템의 운영을 종료했다. 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고했고, 유출 대상자에게 개별 안내를 하고 있다. 점주에게 주문·마스터 태블릿 계정 비밀번호 변경을 안내했으며, 취약점을 전수 점검해 재발 방지 대책을 세우겠다고 밝혔다. (기사 기재)",
+   "scale_short": "피해 매장·고객 규모 미공개",
+   "scale_text": "티오더 태블릿은 전국 매장에 약 35만대(누적 35만대 이상) 보급되어 있다. 유출된 매장 수와 고객 수 등 피해 규모는 공개되지 않았다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-02-x197d22a9",
+   "sources": [
+    {
+     "publisher": "www.asiatoday.co.kr",
+     "title": "[단독] 티오더, 개인정보 유출 사고…어디서 언제 밥 먹었는지까지 털렸...",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202001833302"
+    },
+    {
+     "publisher": "www.mk.co.kr",
+     "title": "테이블 주문 1위 티오더 해킹…점주 비번·손님 번호 샜다",
+     "url": "https://www.mk.co.kr/article/12224361"
+    },
+    {
+     "publisher": "www.boannews.com",
+     "title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147722"
+    }
+   ],
+   "target_text": "티오더 가맹 매장의 점주와 티오더 태블릿으로 이벤트에 참여하거나 호출 서비스를 이용한 매장 이용 고객이다. (기사 기재)",
+   "title": "티오더 해킹으로 가맹점주·매장 이용 고객 개인정보 유출",
+   "updated_at": "2026-12-03T07:36:58Z"
+  },
+  {
+   "category": "insider",
+   "confirmed_date": null,
+   "confirmed_text": "서울 양천경찰서는 서대문경찰서 소속 경장을 개인정보보호법 위반 혐의로 지난달 13일 불구속 송치했다. 이 경장은 업무용 휴대전화로 피해 여성의 차량번호를 무단 조회한 뒤 관련 정보를 지인에게 전달한 것으로 조사됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-08-10",
+     "date_text": "08.10",
+     "label": "양천경찰서, 경장 입건"
+    },
+    {
+     "date_iso": "2026-08-27",
+     "date_text": "08.27",
+     "label": "서대문경찰서, 대기발령 조치"
+    },
+    {
+     "date_iso": "2026-11-13",
+     "date_text": "11.13",
+     "label": "개인정보보호법 위반 혐의로 불구속 송치"
+    },
+    {
+     "date_iso": "2026-11-19",
+     "date_text": "11.19",
+     "label": "서대문경찰서, 양천서로부터 수사 결과 통보받음"
+    },
+    {
+     "date_iso": "2026-11-23",
+     "date_text": "11.23",
+     "label": "서대문경찰서, 해당 경장 직접 조사"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "피해 여성의 집 주소 등 개인정보, 차량번호 조회 정보",
+   "leaked_items_text": "피해 여성의 집 주소 등 개인정보와 차량번호 조회 정보가 지인에게 전달된 것으로 기재되어 있다. (기사 기재)",
+   "notices": [],
+   "org_name": "서대문경찰서",
+   "reported_date": "2026-12-02",
+   "response_text": "양천경찰서는 8월 10일 입건 후 수사하여 송치했다. 서대문경찰서는 8월 27일 대기발령 조치했고, 11월 19일 수사 결과를 통보받은 뒤 11월 23일 직접 조사하는 등 감찰을 진행 중이다. 자료 제출 시점까지 별도의 인사 조치나 징계는 없고 대기발령 상태가 유지된 것으로 기재되어 있다. (기사 기재)",
+   "scale_short": "피해 여성 개인정보(건수 미기재)",
+   "scale_text": "피해 여성의 개인정보로 기재되어 있으며 별도의 건수나 인원은 기사에 기재되지 않았다. (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-02-x08e5a0d9",
+   "sources": [
+    {
+     "publisher": "www.munhwa.com",
+     "title": "헤어진 연인에게 보복하려는 사람에게 개인정보 준 경찰관",
+     "url": "https://www.munhwa.com/article/11635798"
+    },
+    {
+     "publisher": "imnews.imbc.com",
+     "title": "'사적 보복' 범죄에 개인정보 넘긴 경찰관 송치",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870418_36918.html"
+    },
+    {
+     "publisher": "www.dailian.co.kr",
+     "title": "前 연인에게 보복하려는 지인에게 집 주소 유출 한 경찰관 송치",
+     "url": "https://www.dailian.co.kr/news/view/1722699/?sc=Naver"
+    },
+    {
+     "publisher": "www.newsis.com",
+     "title": "전 연인에 보복하려는 지인에 개인정보 넘긴 경찰관, 불구속 송치",
+     "url": "https://www.newsis.com/view/NISX20261202_0003893075"
+    },
+    {
+     "publisher": "www.ikbc.co.kr",
+     "title": "\"헤어진 여친에 보복하려고\"…지인에게 개인정보 넘긴 '현직 경찰관' 송...",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612020067"
+    }
+   ],
+   "target_text": "서대문경찰서 소속 경장이 전 연인 관계였던 피해 여성의 개인정보를 지인에게 전달한 것으로 기재되어 있다. (기사 기재)",
+   "title": "서대문경찰서 소속 경장, 업무용 휴대전화로 차량번호 조회 후 개인정보 전달 혐의로 송치",
+   "updated_at": "2026-12-03T07:36:57Z"
   },
   {
    "category": "misconfig",

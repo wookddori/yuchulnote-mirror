@@ -1,0 +1,54 @@
+{
+ "category": "unknown",
+ "confirmed_date": null,
+ "confirmed_text": "레진엔터테인먼트는 11월 30일 레진코믹스 회원 개인정보 유출 정황을 확인하고 긴급 대응조치를 취한 뒤 관계기관에 신고했다고 밝혔다 (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "레진엔터테인먼트, 유출 정황 확인 및 긴급 대응조치·관계기관 신고"
+  },
+  {
+   "date_iso": "2026-12-03",
+   "date_text": "12.03",
+   "label": "레진코믹스 개인정보 유출 사고 안내 공지 및 보도"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "ID·생년월일·암호화된 이름·연락처·환불계좌·문의이력",
+ "leaked_items_text": "ID, 생년월일, 암호화된 상태로 저장된 이름·전화번호·주소·환불계좌정보, 문의(고객센터) 이력이 유출 또는 유출 가능성이 확인됐다. 비밀번호는 유출되지 않았다 (기사 기재)",
+ "notices": [],
+ "org_name": "레진엔터테인먼트(레진코믹스)",
+ "reported_date": "2026-12-03",
+ "response_text": "사고 인지 즉시 취약점 점검과 보완 조치를 시행하고 관계기관에 신고했다. 유출 가능성이 있는 고객에게 등록된 이메일로 항목별 내용을 개별 통지할 예정이며, 사칭 전화·문자·이메일과 출처 불분명한 링크에 주의하도록 안내했다 (기사 기재)",
+ "scale_short": null,
+ "scale_text": "전체 유출 규모는 기사에 기재되지 않았다 (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-03-x0036b6d1",
+ "sources": [
+  {
+   "publisher": "www.stoo.com",
+   "title": "레진코믹스, 이용자 개인정보 유출 \"긴급 대응조치\" [공식]",
+   "url": "http://www.stoo.com/article.php?aid=110196082308"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "레진코믹스,고객센터 상담 내역 유출 사고 인정",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028361"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209920"
+  },
+  {
+   "publisher": "www.hankyung.com",
+   "title": "레진엔터테인먼트, 324만 건 고객 정보 유출 …개보위 자진 신고",
+   "url": "https://www.hankyung.com/article/202612036488i"
+  }
+ ],
+ "target_text": "2024년 6월 이전 레진코믹스 회원정보이며, 2024년 7월 이후 가입 고객은 해당되지 않는다 (기사 기재)",
+ "title": "레진코믹스 회원 개인정보 유출 정황 확인",
+ "updated_at": "2026-12-03T07:36:59Z"
+}

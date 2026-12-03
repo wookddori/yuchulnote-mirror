@@ -1,0 +1,74 @@
+{
+ "category": "insider",
+ "confirmed_date": null,
+ "confirmed_text": "서울 양천경찰서는 서대문경찰서 소속 경장을 개인정보보호법 위반 혐의로 지난달 13일 불구속 송치했다. 이 경장은 업무용 휴대전화로 피해 여성의 차량번호를 무단 조회한 뒤 관련 정보를 지인에게 전달한 것으로 조사됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-08-10",
+   "date_text": "08.10",
+   "label": "양천경찰서, 경장 입건"
+  },
+  {
+   "date_iso": "2026-08-27",
+   "date_text": "08.27",
+   "label": "서대문경찰서, 대기발령 조치"
+  },
+  {
+   "date_iso": "2026-11-13",
+   "date_text": "11.13",
+   "label": "개인정보보호법 위반 혐의로 불구속 송치"
+  },
+  {
+   "date_iso": "2026-11-19",
+   "date_text": "11.19",
+   "label": "서대문경찰서, 양천서로부터 수사 결과 통보받음"
+  },
+  {
+   "date_iso": "2026-11-23",
+   "date_text": "11.23",
+   "label": "서대문경찰서, 해당 경장 직접 조사"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "피해 여성의 집 주소 등 개인정보, 차량번호 조회 정보",
+ "leaked_items_text": "피해 여성의 집 주소 등 개인정보와 차량번호 조회 정보가 지인에게 전달된 것으로 기재되어 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "서대문경찰서",
+ "reported_date": "2026-12-02",
+ "response_text": "양천경찰서는 8월 10일 입건 후 수사하여 송치했다. 서대문경찰서는 8월 27일 대기발령 조치했고, 11월 19일 수사 결과를 통보받은 뒤 11월 23일 직접 조사하는 등 감찰을 진행 중이다. 자료 제출 시점까지 별도의 인사 조치나 징계는 없고 대기발령 상태가 유지된 것으로 기재되어 있다. (기사 기재)",
+ "scale_short": "피해 여성 개인정보(건수 미기재)",
+ "scale_text": "피해 여성의 개인정보로 기재되어 있으며 별도의 건수나 인원은 기사에 기재되지 않았다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-02-x08e5a0d9",
+ "sources": [
+  {
+   "publisher": "www.munhwa.com",
+   "title": "헤어진 연인에게 보복하려는 사람에게 개인정보 준 경찰관",
+   "url": "https://www.munhwa.com/article/11635798"
+  },
+  {
+   "publisher": "imnews.imbc.com",
+   "title": "'사적 보복' 범죄에 개인정보 넘긴 경찰관 송치",
+   "url": "https://imnews.imbc.com/news/2026/society/article/6870418_36918.html"
+  },
+  {
+   "publisher": "www.dailian.co.kr",
+   "title": "前 연인에게 보복하려는 지인에게 집 주소 유출 한 경찰관 송치",
+   "url": "https://www.dailian.co.kr/news/view/1722699/?sc=Naver"
+  },
+  {
+   "publisher": "www.newsis.com",
+   "title": "전 연인에 보복하려는 지인에 개인정보 넘긴 경찰관, 불구속 송치",
+   "url": "https://www.newsis.com/view/NISX20261202_0003893075"
+  },
+  {
+   "publisher": "www.ikbc.co.kr",
+   "title": "\"헤어진 여친에 보복하려고\"…지인에게 개인정보 넘긴 '현직 경찰관' 송...",
+   "url": "https://www.ikbc.co.kr/article/view/kbc202612020067"
+  }
+ ],
+ "target_text": "서대문경찰서 소속 경장이 전 연인 관계였던 피해 여성의 개인정보를 지인에게 전달한 것으로 기재되어 있다. (기사 기재)",
+ "title": "서대문경찰서 소속 경장, 업무용 휴대전화로 차량번호 조회 후 개인정보 전달 혐의로 송치",
+ "updated_at": "2026-12-03T07:36:57Z"
+}

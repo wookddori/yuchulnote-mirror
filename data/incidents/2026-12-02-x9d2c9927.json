@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "교육부의 해킹 피해 조사 대상 대학 31곳 가운데 18곳에서 총 6만 8644개 계정의 개인정보 유출이 집계됐다. 국민의힘 의원이 교육부로부터 제출받은 자료로 12월 2일 공개됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-02",
+   "date_text": "12.02",
+   "label": "국민의힘 의원이 교육부 제출 자료를 통해 대학별 개인정보 유출 현황 공개"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "학번·사번, 이름, 휴대전화, 생년월일, 일부 주민번호",
+ "leaked_items_text": "학번·사번, 이름, 휴대전화 번호, 생년월일이 유출됐다. 연구비관리시스템에서 유출된 500건 중 448건에는 생년월일 여섯 자리가 포함됐고, 교직원 회계시스템에서는 주민등록번호와 외국인등록번호가 유출됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "대학 정보시스템 해킹 피해 31개 대학(교육부 조사)",
+ "reported_date": "2026-12-02",
+ "response_text": "부산대는 유출 정보에 전화번호나 주민등록번호 등 주요 개인정보는 포함돼 있지 않다고 밝혔다. 해당 의원은 교육부와 수사당국에 해킹 공격 근원지를 파악하고 결과를 보고할 것을 요구했다. (기사 기재)",
+ "scale_short": "18개 대학 6만 8644개 계정",
+ "scale_text": "18개 대학 총 6만 8644개 계정이다. 인제대 2만 4011개, 부산대 1만 2170개, 충남대 7331개, 용인대 2088개, 동의대 1402개, 숙명여대 1284개, 강원대 824개, 인천대 500개, 순천제일대 456개, 춘해보건대 430개로 기재됐다. 부산대는 1만 2170개가 중복 제거 전 수치이며 중복을 제거하면 500여 건이라고 밝혔다. (기사 기재)",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-12-02-x9d2c9927",
+ "sources": [
+  {
+   "publisher": "www.busan.com",
+   "title": "부산·인제대 3만 6100개 개인정보 유출",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026120218042969203"
+  },
+  {
+   "publisher": "mbn.mk.co.kr",
+   "title": "주진우 \"부산대 등 대학서 6만 8,644개 계정 유출 …악용될 위험 커\"",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234232"
+  },
+  {
+   "publisher": "pk.newdaily.co.kr",
+   "title": "주진우 \"대학 18곳서 6만8000여 계정 유출 \"… 대학가 해킹 비상",
+   "url": "https://pk.newdaily.co.kr/site/data/html/2026/12/02/2026120250298.html"
+  },
+  {
+   "publisher": "news.tvchosun.com",
+   "title": "주진우 \"대학가 대규모 해킹 공격까지 당해…6만8000개 개인정보 유출 \"",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290228.html"
+  },
+  {
+   "publisher": "www.newdaily.co.kr",
+   "title": "전국 대학 18곳서 6만8644개 계정 개인정보 유출 … 주민등록번호까지 ...",
+   "url": "https://www.newdaily.co.kr/site/data/html/2026/12/02/2026120250291.html"
+  }
+ ],
+ "target_text": "대학 정보시스템으로, 학생용 온라인 수업 사이트, 연구비관리시스템, 교직원용 회계시스템이 포함됐다. (기사 기재)",
+ "title": "대학 정보시스템 해킹, 조사 대상 31곳 중 18곳서 6만 8644개 계정 개인정보 유출",
+ "updated_at": "2026-12-03T07:36:57Z"
+}

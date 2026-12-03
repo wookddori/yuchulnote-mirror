@@ -1,0 +1,64 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "삼성화재는 상담업무 위탁업체인 메타엠의 시스템 해킹으로 고객 18명의 휴대전화번호가 유출된 사실을 확인했다고 2일 밝혔다. 메타엠은 당초 삼성화재 고객정보가 유출되지 않은 것으로 파악해 전달했으나, 이후 자체 디지털 포렌식 조사에서 일부 고객의 개인정보 유출 사실이 확인됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-12",
+   "date_text": "11.12",
+   "label": "메타엠, 고객 상담 시스템에 대한 외부 해킹 공격 인지"
+  },
+  {
+   "date_iso": "2026-11-13",
+   "date_text": "11.13",
+   "label": "메타엠, 한국인터넷진흥원·개인정보보호위원회에 신고"
+  },
+  {
+   "date_iso": "2026-12-02",
+   "date_text": "12.02",
+   "label": "삼성화재, 고객 18명 휴대전화번호 유출 확인 및 한국인터넷진흥원 신고"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "휴대전화번호 18건",
+ "leaked_items_text": "휴대전화번호 18건이며, 이외에 추가로 유출된 고객정보는 없는 것으로 파악됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "삼성화재",
+ "reported_date": "2026-12-02",
+ "response_text": "메타엠은 지난달 12일 외부 해킹 공격을 인지하고 이튿날 한국인터넷진흥원과 개인정보보호위원회에 신고했다. 삼성화재는 2일 유출 사실을 확인한 직후 한국인터넷진흥원에 신고했으며, 유출 대상 고객에게 개별 안내할 예정이다. 추가 피해 여부를 확인하고 위탁업체에 대한 정보보호 관리·감독을 강화하겠다고 밝혔다. (기사 기재)",
+ "scale_short": "고객 18명",
+ "scale_text": "고객 18명, 휴대전화번호 18건 (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-02-x4cb6d4be",
+ "sources": [
+  {
+   "publisher": "digitalchosun.dizzo.com",
+   "title": "삼성화재도 고객 정보 유출 … 상담 위탁업체 해킹에 18명 피해",
+   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280216.html"
+  },
+  {
+   "publisher": "www.ytn.co.kr",
+   "title": "삼성화재, 위탁업체 해킹에 고객 18명 정보 유출",
+   "url": "https://www.ytn.co.kr/_ln/0102_202612021812115385"
+  },
+  {
+   "publisher": "www.ntoday.co.kr",
+   "title": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131325"
+  },
+  {
+   "publisher": "www.thepublic.kr",
+   "title": "삼성화재, 위탁업체 해킹에 고객 휴대전화번호 18건 유출",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=329582"
+  },
+  {
+   "publisher": "www.pointdaily.co.kr",
+   "title": "삼성화재, 위탁사 해킹 사고로 고객 전화번호 18건 유출",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328449"
+  }
+ ],
+ "target_text": "삼성화재 고객 중 일부 고객 18명 (기사 기재)",
+ "title": "삼성화재 고객 상담 위탁업체 메타엠 해킹으로 고객 휴대전화번호 18건 유출",
+ "updated_at": "2026-12-03T07:36:57Z"
+}

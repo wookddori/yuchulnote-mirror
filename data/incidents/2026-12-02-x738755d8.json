@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "엔씨 다이노스는 11월 29일 발생한 비인가 접근을 12월 1일 확인했다. 비인가자가 구단 홈페이지 서비스의 유출된 접속 키를 이용해 시스템에 접근하면서 고객 개인정보가 유출됐다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-11-29",
+   "date_text": "11.29",
+   "label": "비인가 접근 발생"
+  },
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "유출 확인, 유출된 접속 키와 불법 접근 IP 차단"
+  },
+  {
+   "date_iso": "2026-12-02",
+   "date_text": "12.02",
+   "label": "구단 공식 사과문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "아이디·이름·연락처·주소·CI·DI 등",
+ "leaked_items_text": "아이디, 이름, 일방향 암호화된 비밀번호, 성별, 생년월일, 휴대전화번호, 이메일, 주소, 연계정보(CI), 중복가입확인정보(DI)가 유출됐다. 만 14세 미만 아동은 법정대리인의 CI·DI도 포함됐다. 고객에 따라 유출 항목은 다를 수 있다 (기사 기재).",
+ "notices": [],
+ "org_name": "엔씨 다이노스",
+ "reported_date": "2026-12-02",
+ "response_text": "구단은 유출된 접속 키와 불법 접근 IP를 차단하고 개인정보보호위원회와 한국인터넷진흥원에 신고했다. 추가 피해 여부를 확인하고 관계 기관 조사에 협조 중이며, 접속 키가 외부로 유출된 세부 경위를 조사하고 있다. 이용자에게 2차 피해에 유의하고 구단 홈페이지 비밀번호를 변경하도록 안내했다 (기사 기재).",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "leisure",
+ "sector_tags": [],
+ "slug": "2026-12-02-x738755d8",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "엔씨 다이노스 개인정보 유출 , CI·DI·아동 법정대리인 정보 포함",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028338"
+  }
+ ],
+ "target_text": "엔씨 다이노스 구단 홈페이지 고객 (기사 기재).",
+ "title": "엔씨 다이노스 구단 홈페이지 접속 키 유출에 따른 비인가 접근, 고객 개인정보 유출",
+ "updated_at": "2026-12-03T07:36:59Z"
+}
