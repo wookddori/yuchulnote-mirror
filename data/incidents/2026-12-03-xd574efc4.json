@@ -1,0 +1,49 @@
+{
+ "category": "insider",
+ "confirmed_date": null,
+ "confirmed_text": "원주경찰서는 2025년 8월 초순경 2024년 3월 28일 112 신고자의 신원을 특정할 수 있는 정보가 외부로 유출된 사실을 확인했고, 12월 1일 오전 9시 23분 공식 홈페이지에 형사과 명의의 개인정보 유출 통지문과 사과문을 게시했다. 외부 해킹이 아닌 구두 누설로 확인되었다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": null,
+   "date_text": "2024.03.28",
+   "label": "유출 대상이 된 112 신고 접수일"
+  },
+  {
+   "date_iso": null,
+   "date_text": "2025.08",
+   "label": "신고자 성명 구두 유출 발생(8월 초순경)"
+  },
+  {
+   "date_iso": null,
+   "date_text": "2026.12.01",
+   "label": "원주경찰서 홈페이지에 개인정보 유출 통지문 및 사과문 게시"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "112 신고자 성명",
+ "leaked_items_text": "112 신고자의 성명 (기사 기재)",
+ "notices": [],
+ "org_name": "강원경찰청 원주경찰서",
+ "reported_date": "2026-12-03",
+ "response_text": "원주경찰서는 직원 대상 개인정보 보호 교육을 실시했고, 별도의 파일이나 자료가 없어 원본 파일 삭제 등의 조치는 필요하지 않다고 설명했다. 향후 내부 개인정보 보호 관리체계를 개선하고 지속적인 교육을 실시하겠다고 밝혔으며, 피해가 발생하거나 예상되는 경우 형사과 형사지원팀을 통해 접수하면 상담과 손해배상 등 피해구제 절차를 지원하겠다고 안내했다 (기사 기재).",
+ "scale_short": null,
+ "scale_text": "기사에 유출 인원 수는 기재되지 않았다 (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-03-xd574efc4",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "원주경찰서, 112 신고자 신원 외부 누설…사고 발생 1년 4개월 만에 유출 공지",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209941"
+  },
+  {
+   "publisher": "news.lghellovision.net",
+   "title": "[단독]원주 개인정보 유출 파장…행정사무조사 재추진",
+   "url": "http://news.lghellovision.net/news/articleView.html?idxno=564691"
+  }
+ ],
+ "target_text": "2024년 3월 28일 112 신고자 (기사 기재)",
+ "title": "원주경찰서, 112 신고자 성명 구두 누설",
+ "updated_at": "2026-12-03T11:27:12Z"
+}

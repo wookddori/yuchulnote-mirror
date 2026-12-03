@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "바른컴퍼니는 11월 30일 접속 기록을 통해 개인정보 유출 사실을 확인했고, 12월 2일 오후 7시 44분 홈페이지에 공지했다. 신원이 확인되지 않은 제3자가 11월 26일부터 30일까지 닷새간 자동화된 수단으로 모바일 청첩장 서비스 '레터비콤마(letterB,)'에 접속해 청첩장에 기재된 개인정보를 수집했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-10-07",
+   "date_text": "10.07",
+   "label": "바른컴퍼니, 지난해 11~12월 발생한 데이터베이스 불법 접근 사실을 파악"
+  },
+  {
+   "date_iso": "2026-10-10",
+   "date_text": "10.10",
+   "label": "바른컴퍼니, 2016~2021년 제작 모바일 청첩장 개인정보 유출 가능성 공지"
+  },
+  {
+   "date_iso": "2026-11-26",
+   "date_text": "11.26",
+   "label": "제3자가 자동화된 수단으로 레터비콤마 접속 및 개인정보 수집 시작(30일까지)"
+  },
+  {
+   "date_iso": "2026-11-30",
+   "date_text": "11.30",
+   "label": "접속 기록으로 유출 확인, 접속 경로 차단 및 보안 조치"
+  },
+  {
+   "date_iso": "2026-12-02",
+   "date_text": "12.02",
+   "label": "홈페이지에 개인정보 유출 사실 공지(오후 7시 44분)"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·연락처·축의금 계좌번호·예식 일시/장소·사진",
+ "leaked_items_text": "신랑·신부 및 혼주의 성명과 연락처, 축의금 계좌번호, 예식 일시 및 장소, 청첩장에 등록된 사진이 유출됐다. 주민등록번호 등 고유식별정보는 포함되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "바른컴퍼니(바른손카드)",
+ "reported_date": "2026-12-03",
+ "response_text": "회사는 11월 30일 당일 개인정보 수집에 이용된 접속 경로를 차단하고 자동화된 대량 수집을 막기 위한 보안 조치를 취했다. 개인정보보호위원회에 유출 사실을 신고하고 수사기관에 수사를 의뢰할 예정이며, 이용자에게 의심스러운 메시지의 링크를 열지 말고 회신·송금하지 말 것을 안내했다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": "유출된 개인정보의 규모와 피해 고객 수는 공개되지 않았다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-03-x1989c447",
+ "sources": [
+  {
+   "publisher": "monthly.chosun.com",
+   "title": "[단독] 신랑·신부 개인정보 도 털렸다… 국내 1위 바른손카드 모바일 청...",
+   "url": "https://monthly.chosun.com/news/articleView.html?idxno=72191"
+  },
+  {
+   "publisher": "www.srtimes.kr",
+   "title": "'국내 청첩장 1위' 바른컴퍼니, 모바일 청첩장 고객 정보 유출",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=219361"
+  },
+  {
+   "publisher": "biz.sbs.co.kr",
+   "title": "청첩장 1위 뚫렸다...축의금 계좌·사진·연락처 유출",
+   "url": "https://biz.sbs.co.kr/article_hub/20000350525?division=NAVER"
+  }
+ ],
+ "target_text": "바른컴퍼니가 운영하는 모바일 청첩장 서비스 '레터비콤마(letterB,)'에 등록된 청첩장 정보이다. (기사 기재)",
+ "title": "바른손카드 모바일 청첩장 서비스 '레터비콤마' 개인정보 유출",
+ "updated_at": "2026-12-03T11:27:11Z"
+}
