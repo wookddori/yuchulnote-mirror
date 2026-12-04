@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "중앙청과는 지난 1일 회사 업무시스템에 대한 외부 비인가 접근으로 홈페이지 회원가입 고객의 개인정보가 유출된 사실을 확인했다고 3일 공지했다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "외부 비인가 접근에 따른 개인정보 유출 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-03",
+   "date_text": "12.03",
+   "label": "홈페이지에 사과 및 안내 공지문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "관리번호·성명·ID·가입일, 일부 휴대폰번호",
+ "leaked_items_text": "관리번호·성명·회원 아이디(ID)·가입일 4,187건, 관리번호·성명·회원 아이디(ID)·가입일·휴대폰번호 183건이 유출됐다. 비밀번호는 확인된 유출 항목에 포함되지 않았다 (기사 기재).",
+ "notices": [],
+ "org_name": "중앙청과",
+ "reported_date": "2026-12-03",
+ "response_text": "중앙청과는 대상 시스템 네트워크 격리, 침입 경로 차단, 공격에 사용된 계정의 권한 회수·비활성화, 시스템 권한 조정을 완료하고 관계기관에 신고한 뒤 사고 경위를 조사 중이다. 고객에게 비밀번호 변경과 사칭 연락 유의를 안내했다 (기사 기재).",
+ "scale_short": "회원 정보 4,370건(4,187건+183건)",
+ "scale_text": "4,187건과 183건을 합한 4,370건이 유출됐다고 한 기사가 보도했으며, 다른 기사는 두 항목군의 단순 합산이 4,370건이나 공지문에 전체 합계 건수나 중복 포함 여부가 명시되지 않았다고 보도했다 (기사 기재).",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-03-x6c35e304",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "가락시장 중앙청과 업무시스템 뚫렸다···회원 정보 4천여건 유출",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028414"
+  },
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "중앙청과, 고객 개인정보 유출 ···4,370건 피해 확인",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42027"
+  }
+ ],
+ "target_text": "가락동농수산물도매시장 도매시장법인 주식회사 중앙청과의 홈페이지 회원가입 고객 (기사 기재).",
+ "title": "가락시장 도매시장법인 중앙청과 홈페이지 회원 개인정보 4,370건 유출",
+ "updated_at": "2026-12-04T00:15:24Z"
+}
