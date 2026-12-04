@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "산업은행은 12월 3일 퇴직연금·뱅킹 시스템에 대한 외부 접근 정황을 파악하고 IP 차단 등 긴급 보안 조치를 취했으며, 이후 정밀 분석에서 일부 정보에 비정상적으로 접근할 수 있었던 흔적이 추가로 확인됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-03",
+   "date_text": "12.03",
+   "label": "외부 접근 정황 파악 및 IP 차단 등 긴급 보안 조치"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "정밀 분석에서 비정상 접근 흔적 추가 확인, 유출 여부·범위 조사 중이라고 공개"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "퇴직연금 가입정보 등 개인(신용)정보(유출 가능성)",
+ "leaked_items_text": "일부 고객의 퇴직연금 가입정보 등 개인(신용)정보가 외부로 유출됐을 가능성이 있다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국산업은행",
+ "reported_date": "2026-12-04",
+ "response_text": "산업은행은 IP 차단 등 긴급 보안 조치를 취했고, 관계기관과 협의해 신고 등 후속 절차를 진행 중이다. 실제 유출 여부와 범위를 조사하고 있으며, 조사 결과가 나오는 대로 고객에게 알리고 추가 피해 방지와 재발 방지 대책을 마련하겠다는 입장이다. (기사 기재)",
+ "scale_short": "일부 고객(규모 미공개)",
+ "scale_text": "일부 고객이며 구체적인 규모는 기사에 기재되지 않았다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-04-x52994fbc",
+ "sources": [
+  {
+   "publisher": "news.sbs.co.kr",
+   "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황… 유출 가능성 조사\"",
+   "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008878386&plink=ORI"
+  },
+  {
+   "publisher": "www.hankyung.com",
+   "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황… 유출 가능성 조사...",
+   "url": "https://www.hankyung.com/article/2026120406487"
+  },
+  {
+   "publisher": "www.kmib.co.kr",
+   "title": "[속보] 산업은행 “퇴직연금·뱅킹 시스템 해킹 정황… 유출 가능성 조사...",
+   "url": "https://www.kmib.co.kr/article/20261204500539"
+  },
+  {
+   "publisher": "www.hidomin.com",
+   "title": "산업은행도 뚫렸나…퇴직연금 고객 정보 유출 가능성에 긴급 보안 조치",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=732353"
+  },
+  {
+   "publisher": "www.etoday.co.kr",
+   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심 정황⋯긴급 보안 조치",
+   "url": "https://www.etoday.co.kr/news/view/2657169"
+  }
+ ],
+ "target_text": "한국산업은행 퇴직연금·뱅킹 시스템 (기사 기재)",
+ "title": "한국산업은행 퇴직연금·뱅킹 시스템 외부 비정상 접근 및 개인정보 유출 가능성",
+ "updated_at": "2026-12-04T11:01:01Z"
+}
