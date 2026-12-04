@@ -1,10 +1,10 @@
 {
- "content_hash": "e5bab78ada4c0d728c6fc386958b450e00a0801b9ac972117f686ea049276894",
- "incident_count": 457,
+ "content_hash": "4f689eed59200dfb600b4648db5d85b189edaefcc77a7c562978fbaddad30bd8",
+ "incident_count": 458,
  "last_checked_at": "2026-12-04T04:00:00Z",
  "schema_version": 1,
  "sector_counts": {
-  "education": 56,
+  "education": 57,
   "finance": 80,
   "industry": 34,
   "it": 44,
