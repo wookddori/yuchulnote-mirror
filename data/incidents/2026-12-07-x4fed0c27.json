@@ -1,0 +1,74 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "DHL 본사가 위탁한 임직원 만족도 설문조사(EOS) 수탁업체 시스템에 권한 없는 제3자가 8월 29일부터 10월 8일 사이 무단 접근해 DHL코리아 임직원 개인정보를 포함한 정보를 일부 다운로드했고, 별도로 교육관리 시스템(CIS Portal) 운영 DB에도 11월 6일과 9~10일 무단 접근이 있었다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-08-29",
+   "date_text": "08.29",
+   "label": "설문조사(EOS) 수탁업체 시스템 무단 접근 시작"
+  },
+  {
+   "date_iso": "2026-10-08",
+   "date_text": "10.08",
+   "label": "설문조사(EOS) 수탁업체 시스템 무단 접근 종료"
+  },
+  {
+   "date_iso": "2026-11-06",
+   "date_text": "11.06",
+   "label": "교육관리 시스템(CIS Portal) 운영 DB 무단 접근(11.06, 11.09~10)"
+  },
+  {
+   "date_iso": "2026-11-07",
+   "date_text": "11.07",
+   "label": "임직원 첫 통지 및 개인정보위 신고(설문조사 건)"
+  },
+  {
+   "date_iso": "2026-11-25",
+   "date_text": "11.25",
+   "label": "개인정보위 신고(교육관리 시스템 건)"
+  },
+  {
+   "date_iso": "2026-11-26",
+   "date_text": "11.26",
+   "label": "임직원에게 두 번째 유출 통지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·사번·ID·업무용 이메일·직책·직급·조직·근무지",
+ "leaked_items_text": "교육관리 시스템에서는 성명, 사번, 사용자 ID, 업무용 이메일 주소, 직책, 직급, 조직 및 근무지 정보가 유출됐다. 설문조사 업체 건의 유출 항목은 공개되지 않았다. (기사 기재)",
+ "notices": [],
+ "org_name": "DHL코리아",
+ "reported_date": "2026-12-07",
+ "response_text": "DHL 본사는 탈취된 계정을 비활성화하고 권한을 회수했으며 비밀번호를 재설정했다. DHL코리아는 임직원에게 11월 7일과 26일 두 차례 유출 사실을 알렸고, 11월 7일과 25일 개인정보보호위원회에 각각 신고했다. 회사 측은 유출 정보가 다른 목적으로 이용되거나 추가 피해가 발생한 사례는 확인되지 않았다고 밝혔다. 개인정보위는 신고 내용을 토대로 유출 경위와 피해 규모를 파악할 예정이다. (기사 기재)",
+ "scale_short": "교육관리 시스템 임직원 1,031명(설문 건 조사 중)",
+ "scale_text": "교육관리 시스템(CIS Portal)에서 DHL코리아 임직원 1천31명의 개인정보가 유출됐다. 설문조사 업체 건의 규모는 공개되지 않았고 조사 중이다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-07-x4fed0c27",
+ "sources": [
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "DHL코리아 임직원 개인정보 잇단 유출 …최소 1천31명",
+   "url": "https://www.yna.co.kr/view/AKR20261206026600530?input=1195m"
+  },
+  {
+   "publisher": "www.slist.kr",
+   "title": "DHL코리아 임직원 개인정보 잇단 유출 …최소 1031명",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=787576"
+  },
+  {
+   "publisher": "www.financialpost.co.kr",
+   "title": "본사 위탁시스템 뚫린 DHL코리아…국내 직원 1천여명 인사 정보 노출",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305241"
+  },
+  {
+   "publisher": "biz.sbs.co.kr",
+   "title": "DHL코리아, 임직원 1천여명 개인정보 유출",
+   "url": "https://biz.sbs.co.kr/article_hub/20000351088?division=NAVER"
+  }
+ ],
+ "target_text": "DHL코리아 소속 임직원. 설문조사(EOS) 수탁 외부업체 시스템과 DHL 본사 교육관리 시스템(CIS Portal) 위탁 운영사 DHL 인포메이션 서비스의 운영 DB가 대상이었다. (기사 기재)",
+ "title": "DHL코리아 임직원 개인정보 두 차례 유출",
+ "updated_at": "2026-12-06T23:12:29Z"
+}
