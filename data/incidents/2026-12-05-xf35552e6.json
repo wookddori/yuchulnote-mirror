@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "11번가는 지난 3일 외부의 비정상적인 시스템 접근 정황을 확인한 뒤 해당 접근 경로를 차단했다고 5일 밝혔다. 4일 개인정보보호위원회와 한국인터넷진흥원(KISA)에 유출 사실을 신고하고, 같은 날 대상자에게 문자메시지와 이메일로 개별 안내했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-03",
+   "date_text": "12.03",
+   "label": "외부의 비정상적인 시스템 접근 정황 확인 및 접근 경로 차단"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "개인정보보호위원회·KISA 신고 및 대상자 개별 안내"
+  },
+  {
+   "date_iso": "2026-12-05",
+   "date_text": "12.05",
+   "label": "11번가 유출 사실 공식 발표"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "판매자 이름·휴대전화번호·이메일, 고객 휴대전화번호",
+ "leaked_items_text": "판매자는 상품 페이지에 공개돼 있던 이름, 휴대전화번호, 이메일 주소가 유출됐다. 고객은 대부분 휴대전화번호가 유출됐고, 이름과 휴대전화번호가 함께 유출된 사례는 61건이다. (기사 기재)",
+ "notices": [],
+ "org_name": "11번가",
+ "reported_date": "2026-12-05",
+ "response_text": "11번가는 비정상 접근 경로 차단, 개인정보보호위원회·KISA 신고, 대상자 개별 통지를 완료했다고 밝혔다. (기사 기재)",
+ "scale_short": "총 7485명",
+ "scale_text": "유출 대상자는 총 7485명이다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-05-xf35552e6",
+ "sources": [
+  {
+   "publisher": "www.yonhapnewstv.co.kr",
+   "title": "11번가 외부 침입에 개인정보 유출 …7,485명 피해",
+   "url": "http://www.yonhapnewstv.co.kr/news/AKR20261205175911VTn"
+  },
+  {
+   "publisher": "www.gukjenews.com",
+   "title": "11번가서 판매자·고객 개인정보 7485명 유출 …비정상 접근 차단 완료",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773350"
+  },
+  {
+   "publisher": "mbn.mk.co.kr",
+   "title": "'11번가'도 개인정보 털렸다…판매자·고객 7,485명 피해",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234770"
+  },
+  {
+   "publisher": "news.sbs.co.kr",
+   "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+   "url": "https://news.sbs.co.kr/news/endPage.do?cooper=NAVER&news_id=N1008879143&plink=ORI"
+  },
+  {
+   "publisher": "www.etoday.co.kr",
+   "title": "11번가, 외부 침입으로 7485명 개인정보 유출",
+   "url": "https://www.etoday.co.kr/news/view/2657243"
+  }
+ ],
+ "target_text": "11번가 판매자와 고객이며, 피해자의 대다수는 판매자이다. (기사 기재)",
+ "title": "11번가 외부 비정상 접근으로 판매자·고객 개인정보 유출",
+ "updated_at": "2026-12-06T11:00:45Z"
+}

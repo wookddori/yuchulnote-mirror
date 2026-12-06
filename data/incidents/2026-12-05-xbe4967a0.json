@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "해비치호텔앤드리조트가 12월 1일 사고를 인지한 뒤 피해 서버를 네트워크에서 격리하고 시스템 계정 정보를 변경했으며, 관계기관에 신고하고 정밀 조사를 진행 중이다. 외부로 반출된 사실은 확인되지 않았으나 정보를 열람할 수 있는 상태였던 것으로 확인되었다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-01",
+   "date_text": "12.01",
+   "label": "사고 인지, 피해 서버 네트워크 격리 및 시스템 계정 정보 변경"
+  },
+  {
+   "date_iso": "2026-12-05",
+   "date_text": "12.05",
+   "label": "회원 전체에게 문자메시지·이메일로 유출 사실 안내 보도"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명·성별·생년월일·주소·회원번호",
+ "leaked_items_text": "현재까지 확인된 유출 항목은 성명, 성별, 생년월일, 주소, 회원번호이다. (기사 기재)",
+ "notices": [],
+ "org_name": "해비치호텔앤드리조트",
+ "reported_date": "2026-12-05",
+ "response_text": "12월 1일 사고 인지 후 피해 서버를 네트워크에서 격리하고 시스템 계정 정보를 변경했으며, 관계기관에 신고하고 정밀 조사를 진행하고 있다. (기사 기재)",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "leisure",
+ "sector_tags": [],
+ "slug": "2026-12-05-xbe4967a0",
+ "sources": [
+  {
+   "publisher": "www.kmaeil.com",
+   "title": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661152"
+  }
+ ],
+ "target_text": "해비치호텔앤드리조트 회원 전체에게 문자메시지와 이메일로 유출 사실을 안내했다. (기사 기재)",
+ "title": "해비치호텔앤드리조트 회원 개인정보 유출",
+ "updated_at": "2026-12-06T11:00:45Z"
+}

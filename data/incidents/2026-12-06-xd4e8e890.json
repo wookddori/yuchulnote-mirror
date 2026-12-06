@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "공소청은 직원 전용 인터넷 사이트 '복지징검다리'에 대한 외부의 비정상 접근으로 개인정보가 유출된 사실을 12월 4일 확인했고 12월 6일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "복지징검다리 외부 비정상 접근 및 개인정보 유출 확인"
+  },
+  {
+   "date_iso": "2026-12-06",
+   "date_text": "12.06",
+   "label": "공소청 유출 사실 공지, 사이트 외부 접속 차단 및 관계기관 신고 완료"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름, 소속, 직급, 전·현직 여부",
+ "leaked_items_text": "이름, 소속, 직급, 전·현직 여부 등 4개 항목이다. (기사 기재)",
+ "notices": [],
+ "org_name": "공소청",
+ "reported_date": "2026-12-06",
+ "response_text": "공소청은 비정상 접근을 확인한 즉시 외부에서 해당 사이트에 접속할 수 없도록 차단했고, 개인정보보호법 등 관련 규정에 따라 관계기관에 신고를 마쳤다. 피해 직원에게는 홈페이지 공지 또는 개별 통지로 안내할 방침이며, 접근 방식을 규명하고 관계기관과 협의하여 수사의뢰 검토 등 후속조치를 진행하겠다고 밝혔다. 해당 사이트는 형사사법정보시스템(KICS) 등 내부시스템과 분리되어 사건처리 업무에 영향이 없다고 설명했다. (기사 기재)",
+ "scale_short": "전·현직 직원 1만3927명",
+ "scale_text": "전·현직 공소청 직원 1만3927명이다. (기사 기재)",
+ "sector": "public",
+ "sector_tags": [],
+ "slug": "2026-12-06-xd4e8e890",
+ "sources": [
+  {
+   "publisher": "www.sidae.com",
+   "title": "공소청도 털렸다…검사 정보 유출 에 보이스피싱 비상",
+   "url": "https://www.sidae.com/article/2026120617530016003"
+  },
+  {
+   "publisher": "www.sedaily.com",
+   "title": "검사 개인정보 도 새나갔다…공소청 직원전용 사이트서 1.4만 명 개인정보 ...",
+   "url": "https://www.sedaily.com/article/20123342"
+  },
+  {
+   "publisher": "www.fnnews.com",
+   "title": "공소청 직원전용 복지포털 뚫렸다... 전현직 1만3927명 개인정보 유출",
+   "url": "https://www.fnnews.com/news/202612061821037037"
+  },
+  {
+   "publisher": "www.yonhapnewstv.co.kr",
+   "title": "'검사도 털렸다' 공소청 직원 1.4만명 정보 유출 …\"사칭 보이스피싱 주...",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261206182817rMG"
+  },
+  {
+   "publisher": "www.kmib.co.kr",
+   "title": "검사 등 공소청 직원 1만3900명 정보 유출 … “보이스피싱 조심”",
+   "url": "https://www.kmib.co.kr/article/20261206501170"
+  }
+ ],
+ "target_text": "공소청 직원 전용 인터넷 사이트 '복지징검다리'로, 직원들이 연수시설과 예식장 등을 예약할 때 이용하는 사이트이다. (기사 기재)",
+ "title": "공소청 직원 전용 사이트 '복지징검다리' 개인정보 유출",
+ "updated_at": "2026-12-06T11:00:47Z"
+}

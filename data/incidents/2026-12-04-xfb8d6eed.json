@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "그레이트북스는 12월 3일 개인정보 유출 사실을 확인했고 12월 4일 홈페이지에 유출 안내 및 사과문을 게시했다. 제3자가 홈페이지에 비정상적으로 접근해 개인정보를 조회했다고 밝혔다. 정확한 유출 시점과 사고 경위는 조사 중이다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-03",
+   "date_text": "12.03",
+   "label": "그레이트북스 개인정보 유출 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "홈페이지에 유출 안내 및 사과문 게시, 피해 고객에게 개별 문자 안내"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "회원번호·이름·연락처·주소·이메일·아이디·암호화 비밀번호 등 8개 항목",
+ "leaked_items_text": "회원번호, 이름, 전화번호, 주소, 이메일, 동의정보, 로그인 아이디, 암호화된 비밀번호 등 8개 항목이다. 회원가입 시 기재하는 자녀의 이름·성별·생년월일 유출 여부는 기사에서 확인되지 않았다 (기사 기재).",
+ "notices": [],
+ "org_name": "그레이트북스",
+ "reported_date": "2026-12-04",
+ "response_text": "외부 접근 차단, 보안 취약점 보완, 관계기관 신고를 실시했다. 피해가 확인된 고객에게 개별 문자메시지로 안내했고 12월 4일 오후 8시까지 유선 고객센터를 운영한다고 안내했다. 고객에게 비밀번호 변경과 사칭 전화·문자·이메일 주의를 권고했다 (기사 기재).",
+ "scale_short": "피해 인원 미공개",
+ "scale_text": "전체 피해 인원은 공개되지 않았다 (기사 기재).",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-04-xfb8d6eed",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209968"
+  },
+  {
+   "publisher": "www.kmaeil.com",
+   "title": "[단독]영유아 전문 출판사도 털렸다...'그레이트북스' 개인정보 유출 사...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661150"
+  }
+ ],
+ "target_text": "영유아·어린이 전문 출판기업 그레이트북스의 홈페이지 회원 (기사 기재).",
+ "title": "그레이트북스 회원 개인정보 유출",
+ "updated_at": "2026-12-06T11:00:45Z"
+}
