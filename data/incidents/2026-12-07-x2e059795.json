@@ -1,0 +1,69 @@
+{
+ "category": "vendor",
+ "confirmed_date": null,
+ "confirmed_text": "재단법인 행복ICT 서버에서 외부 비인가 접근에 따른 침해 정황과, 회원·판매자(생산자)·관리자 개인정보가 담긴 DB 덤프 파일이 서버 내부에 생성된 사실이 확인되었다. 실제 외부 반출 여부는 확인되지 않았으며 한국인터넷진흥원(KISA) 등과 정밀 조사 중이다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "행복ICT가 외부 비인가 접근에 따른 서버 침해 정황을 인지"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "행복ICT가 KISA에 침해사고 신고"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "행복ICT가 세종로컬푸드에 사고 발생 사실을 통보(오후 2시 31분경)"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "행복ICT·세종로컬푸드가 침해 경위, 대상 항목, 대응 계획을 공개"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·연락처·주소·생년월일, 정산계좌, 관리자 계정정보",
+ "leaked_items_text": "회원은 이름, 전화번호, 주소, 생년월일이다. 판매자(생산자)는 이름, 전화번호, 주소와 정산 계좌 정보(은행명, 계좌번호, 예금주)이다. 관리자는 아이디, 암호화된 비밀번호, 전화번호이다. 신용카드 정보, 주민등록번호, 평문 비밀번호는 포함되지 않았다 (기사 기재).",
+ "notices": [],
+ "org_name": "재단법인 행복ICT",
+ "reported_date": "2026-12-07",
+ "response_text": "행복ICT는 12월 4일 KISA에 침해사고를 신고했고, 비인가 접근 경로 차단, 시스템 계정 비밀번호 전면 교체, 보안 취약점 긴급 점검을 진행했다. 세종로컬푸드는 정보주체별 안내문자 발송, 관리자 계정 보안 강화, 2차 피해 예방, 수탁업체 보안조치 이행 확인과 재발방지 대책 마련을 추진한다고 밝혔다. 기사 간 시각 표기가 다르며, 한 기사는 12월 4일 오후 8시 35분경 인지, 다른 기사는 12월 4일 밤 11시 58분 KISA 신고 접수로 적었다 (기사 기재).",
+ "scale_short": null,
+ "scale_text": null,
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-07-x2e059795",
+ "sources": [
+  {
+   "publisher": "www.globale.co.kr",
+   "title": "행복 ICT, 서버 침해로 개인정보 유출 정황 발생",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42097"
+  },
+  {
+   "publisher": "www.ccnnews.co.kr",
+   "title": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419083"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028573"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028574"
+  },
+  {
+   "publisher": "news.kbs.co.kr",
+   "title": "세종로컬푸드 개인정보 유출 정황…“2차 피해 주의”",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732452"
+  }
+ ],
+ "target_text": "세종로컬푸드 및 2022년 서비스가 종료된 김포로컬푸드의 일반 회원, 판매자(생산자), 관리자 (기사 기재).",
+ "title": "행복ICT 서버 침해, 회원·판매자·관리자 개인정보 DB 덤프 파일 생성 정황",
+ "updated_at": "2026-12-07T23:04:04Z"
+}

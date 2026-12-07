@@ -1,0 +1,64 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "NHN클라우드는 12월 7일 홈페이지 공지를 통해 클라우드 서비스에서 외부인의 비인가 접근 및 악성코드 설치에 따른 보안 침해사고가 발생했다고 밝혔다. 침해는 11월 29일부터 12월 5일 사이에 발생했고 회사는 12월 5일 이를 확인했다. 공격자는 엔비디아(NVIDIA) GPU 드라이버의 취약점을 이용해 광주 리전의 컨테이너에 침입한 것으로 파악됐다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-29",
+   "date_text": "11.29",
+   "label": "최초 침입 시도 추정(오전 5시25분경)"
+  },
+  {
+   "date_iso": "2026-12-05",
+   "date_text": "12.05",
+   "label": "NHN클라우드가 침해사고 확인"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "홈페이지 공지 및 KISA 신고 사실 발표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "개인정보 유출 미확인, 일부 인스턴스 외부 통신 흔적",
+ "leaked_items_text": "NHN클라우드는 현재까지 개인정보 유출은 확인되지 않았다고 밝혔다. 일부 고객 인스턴스에서 외부와 통신한 흔적이 발견됐고, 유출된 것으로 보이는 권한은 삭제 조치됐다. (기사 기재)",
+ "notices": [],
+ "org_name": "NHN클라우드",
+ "reported_date": "2026-12-07",
+ "response_text": "NHN클라우드는 공격에 사용된 외부 서버 IP를 차단하고, 침해가 확인된 운영 관리 도구의 API를 중지했으며, 공격 경유 노드를 전원 차단 후 격리했다. 보안 패치를 적용하고 유출된 것으로 보이는 권한을 삭제했으며 인증정보를 교체했다. 한국인터넷진흥원(KISA)에 침해사고를 신고했고 피해 고객사에 개별 통지와 가이드를 제공 중이다. 다른 고객사에는 공격 관련 IP 2곳과의 통신 이력 확인을 요청했고, 피해구제 접수 창구를 운영한다. (기사 기재)",
+ "scale_short": "일부 하이퍼바이저·고객 인스턴스, 피해 규모 조사 중",
+ "scale_text": "일부 하이퍼바이저가 악성코드에 감염됐고 그 위의 고객 인스턴스 일부에서 외부 통신 흔적이 나왔다. 구체적인 침투 경로, 원인, 피해 규모는 조사 중이다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-07-x9d24abac",
+ "sources": [
+  {
+   "publisher": "www.nocutnews.co.kr",
+   "title": "NHN클라우드 광주 국가 AI데이터센터 해킹…일부 고객 서버 피해",
+   "url": "https://www.nocutnews.co.kr/news/6617920"
+  },
+  {
+   "publisher": "biz.heraldcorp.com",
+   "title": "NHN클라우드 광주 데이터센터 해킹…“피해 규모 조사 중”",
+   "url": "https://biz.heraldcorp.com/article/10961107"
+  },
+  {
+   "publisher": "www.newsworks.co.kr",
+   "title": "NHN클라우드 광주 데이터센터 해킹 피해…KISA에 신고",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905784"
+  },
+  {
+   "publisher": "www.mdtoday.co.kr",
+   "title": "NHN클라우드, 외부 해킹으로 광주 데이터센터 뚫려",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629897"
+  },
+  {
+   "publisher": "www.boannews.com",
+   "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147808"
+  }
+ ],
+ "target_text": "NHN클라우드 광주 데이터센터(광주 리전)의 컨테이너, 악성코드에 감염된 일부 하이퍼바이저, 그 위에서 구동되던 일부 고객 인스턴스(가상 서버)가 영향을 받았다. (기사 기재)",
+ "title": "NHN클라우드 광주 데이터센터 침해사고",
+ "updated_at": "2026-12-07T23:04:02Z"
+}

@@ -1,6 +1,315 @@
 {
  "incidents": [
   {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "부산디자인진흥원은 12월 3일 외부 공격자가 아시아디자인플랫폼 시스템에 불법 접근해 일부 첨부파일을 무단 다운로드한 사실을 처음 인지했으며, DB와 서버에 대한 비인가 접근 정황도 확인됐다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-10-03",
+     "date_text": "10.03",
+     "label": "조사 대상 침해 기간 시작"
+    },
+    {
+     "date_iso": "2026-12-03",
+     "date_text": "12.03",
+     "label": "유출 사실 최초 인지, 서비스 중단, 관계기관 신고 및 부산광역시 보고"
+    },
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "피해 서버 외부 통신 차단, 유출 가능성 통지 및 피해 예방 안내문 공개, 조사 대상 침해 기간 종료"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "회원 인적사항, 계정 인증정보, 증빙자료(주민번호·금융정보 가능성)",
+   "leaked_items_text": "추가 유출 가능성이 있는 항목은 회원 아이디, 성명, 생년월일, 성별, 연락처, 이메일, 주소, 소속, 비밀번호 관련 정보 및 계정 인증정보, 회원이 등록한 증빙자료와 첨부서류에 포함된 개인정보이다. 증빙자료에는 주민등록번호 등 고유식별정보와 금융정보가 포함됐을 가능성이 있다. (기사 기재)",
+   "notices": [],
+   "org_name": "부산디자인진흥원(아시아디자인플랫폼)",
+   "reported_date": "2026-12-07",
+   "response_text": "12월 3일 아시아디자인플랫폼 서비스를 중단하고 관계기관 신고 및 부산광역시 보고를 진행했으며, 12월 4일 피해 서버의 외부 통신을 차단하고 개인정보 유출 가능성 통지 및 피해 예방 안내문(공고 제2026-191호)을 공개했다. 증거자료 확보·보존, 침해 원인 정밀 조사, 개인별 유출 여부 확인, 보안 취약점 개선을 진행 중이며, 이용자에게 동일 비밀번호를 쓰는 다른 사이트의 비밀번호 변경과 이중인증 설정, 기관 사칭 전화·문자·이메일 주의를 권고했다. (기사 기재)",
+   "scale_short": "피해 인원·반출 규모 미공개",
+   "scale_text": "전체 피해 인원과 실제 반출된 데이터 규모는 공개되지 않았다. (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-07-xde69e489",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210045"
+    }
+   ],
+   "target_text": "부산디자인진흥원이 운영하는 아시아디자인플랫폼(ADP) 회원 및 이용자. 조사 대상 침해 기간은 10월 3일부터 12월 4일까지이며, 해당 기간 전체에 걸쳐 유출됐다는 의미는 아니라고 진흥원은 설명했다. (기사 기재)",
+   "title": "부산디자인진흥원 아시아디자인플랫폼(ADP) 해킹 개인정보 유출",
+   "updated_at": "2026-12-07T23:04:29Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "레고랜드 코리아는 12월 3일 입장객 예약 시스템 운영사로부터 11월 22일 외부의 비인가 접근으로 일부 고객정보가 노출됐다는 통보를 받고, 12월 7일 홈페이지에 추가 공지를 게시했다. 11월 14일에는 운영사 액세소(Accesso)의 보안 침해 발생을 통보받아 11월 16일 공지한 바 있다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-14",
+     "date_text": "11.14",
+     "label": "레고랜드 코리아, 운영사 액세소의 보안 침해사고 통보 받음"
+    },
+    {
+     "date_iso": "2026-11-16",
+     "date_text": "11.16",
+     "label": "레고랜드 코리아, 최초 개인정보 유출 공지"
+    },
+    {
+     "date_iso": "2026-11-22",
+     "date_text": "11.22",
+     "label": "외부 비인가 접근으로 일부 고객정보 추가 노출"
+    },
+    {
+     "date_iso": "2026-12-03",
+     "date_text": "12.03",
+     "label": "운영사로부터 11월 22일 비인가 접근 통보 받음"
+    },
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "피해 정황이 있는 고객에게 개별 이메일 발송"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "홈페이지에 추가 공지 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "성명, 주소 정보, 입장권 바코드, 일부 가려진 이메일·전화번호",
+   "leaked_items_text": "11월 22일 접근 건은 고객 성명, 국가·행정구역·도시 등 주소 관련 정보, 입장권 바코드 번호이며, 이메일 주소와 전화번호는 일부가 가려진 상태로 조회할 수 있었다. 11월 최초 건은 연간이용권 고객의 성명, 암호화된 생년월일, 주소, 이메일, 전화번호, 연간이용권 바코드 번호 등 6개 항목이다. 신용카드 번호와 은행 계좌정보 등 결제 정보 노출 증거는 현재까지 발견되지 않았다. (기사 기재)",
+   "notices": [],
+   "org_name": "레고랜드 코리아",
+   "reported_date": "2026-12-07",
+   "response_text": "운영사 액세소는 11월 최초 사고 이후 취약한 엔드포인트 제거, 공격 관련 소스 주소 차단, 보안 규칙 강화를 실시했다. 레고랜드 코리아는 관계기관 신고를 완료하고 12월 6일 피해 정황이 있는 고객에게 개별 이메일을 발송했으며, 입장권 바코드 상태 확인과 무단 사용에 대비한 고객 보호 조치를 검토하고 있다. (기사 기재)",
+   "scale_short": "피해 고객 수·입장권 규모 미공개",
+   "scale_text": "전체 피해 고객 수와 노출된 입장권 규모는 기사 작성 시점까지 공개되지 않았다. (기사 기재)",
+   "sector": "leisure",
+   "sector_tags": [],
+   "slug": "2026-12-07-xd55dd287",
+   "sources": [
+    {
+     "publisher": "www.dailysecu.com",
+     "title": "레고랜드 코리아, 추가 해킹 피해 확인…입장권 바코드 노출에 무단 사용 우려",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210047"
+    }
+   ],
+   "target_text": "레고랜드 코리아 리조트의 입장객 예약(티켓팅) 시스템을 이용한 고객이며, 11월 최초 사고에서는 연간이용권 고객이 해당된다. (기사 기재)",
+   "title": "레고랜드 코리아 입장객 예약 시스템 추가 비인가 접근으로 고객정보 노출",
+   "updated_at": "2026-12-07T23:04:04Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "LF몰은 지난 4일 오후 2시 1분께 외부 제3자가 개인정보처리시스템에 인가 없이 접근한 사실이 확인됐다고 7일 공지했다. 구체적인 침입 경로는 공지에 명시되지 않았다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "오후 2시 1분께 제3자가 LF몰 개인정보처리시스템에 비인가 접근한 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "LF몰이 개인정보 유출 사실을 고객에게 공지"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "아이디, 암호화 비밀번호, 이름, 생년월일, 휴대전화번호 등 7개 항목",
+   "leaked_items_text": "아이디, 암호화된 비밀번호, 이름, 생년월일, 휴대전화번호, 성별, 이메일 주소 등 7개 항목이며 고객별로 유출된 정보의 범위는 다르다. (기사 기재)",
+   "notices": [],
+   "org_name": "LF몰(LF)",
+   "reported_date": "2026-12-07",
+   "response_text": "LF몰은 비인가 접근 IP를 차단했고 개인정보보호위원회, 한국인터넷진흥원(KISA), 수사기관에 신고했다. 전담 대응 조직을 구성하고 전체 시스템에 대한 긴급 보안점검을 실시했다. 고객에게 비밀번호 재설정과 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경, 출처 불분명한 전화·문자·이메일 주의를 안내했고 피해 구제 절차와 접수처를 안내했다. 현재까지 확인된 2차 피해는 없다고 밝혔다. (기사 기재)",
+   "scale_short": "고객 15만3376명(메가경제 보도)",
+   "scale_text": "메가경제는 고객 15만3376명의 개인정보가 유출됐다고 보도했다. 연합뉴스와 M이코노미뉴스는 유출 규모가 공지에 명시되지 않았다고 보도했다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-07-xae97b948",
+   "sources": [
+    {
+     "publisher": "www.megaeconomy.co.kr",
+     "title": "15만명 개인 정보 털렸는데…LF, 사고 원인·보상책 빠진 ‘반쪽 안내’...",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596316752082"
+    },
+    {
+     "publisher": "www.yna.co.kr",
+     "title": "LF몰 개인 정보 유출 사고…아이디·휴대전화번호 등 7개 항목",
+     "url": "https://www.yna.co.kr/view/AKR20261207128000030?input=1195m"
+    },
+    {
+     "publisher": "www.m-economynews.com",
+     "title": "LF몰, 외부 불법 접근으로 고객 개인정보 유출 ...당국 신고",
+     "url": "https://www.m-economynews.com/news/article.html?no=74084"
+    },
+    {
+     "publisher": "www.daejonilbo.com",
+     "title": "LF몰도 털렸다… 휴대폰 번호 등 15만 명 개인정보 유출",
+     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2319115"
+    },
+    {
+     "publisher": "www.jemin.com",
+     "title": "LF몰 개인정보 유출 사고…고객 15만 3,376명 정보 외부 노출",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850653"
+    }
+   ],
+   "target_text": "패션기업 LF가 운영하는 온라인 쇼핑몰 LF몰의 고객이다. (기사 기재)",
+   "title": "LF몰 외부인 비인가 접근으로 고객 개인정보 유출",
+   "updated_at": "2026-12-07T23:04:03Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "부산시설공단은 지난 4일 공영주차장 옛 주차정보시스템 서버가 악성코드에 감염된 사실을 확인했고, 7일 이를 밝혔다. 개인정보가 외부로 반출됐는지는 확인되지 않았다 (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "오전 9시 30분께 서버의 반복적 접속 시도 이상 징후 포착, 악성코드 감염 확인, 오전 11시부터 서버 차단·격리, 부산시 사이버침해대응센터 신고"
+    },
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "해당 서버에 개인정보가 저장된 사실 확인"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "한국인터넷진흥원 신고, 홈페이지 공지 및 이용자 약 2만 2000명 대상 안내 문자 발송"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름, 차량번호, 휴대전화번호, 일부 카드번호",
+   "leaked_items_text": "유출 가능성이 있는 항목은 이름, 차량번호, 휴대전화 번호, 일부 신용카드 번호이다. 서버에는 2011~2016년 수집된 신용카드 번호 약 60건이 16자리 전체로 저장돼 있었다 (기사 기재)",
+   "notices": [],
+   "org_name": "부산시설공단",
+   "reported_date": "2026-12-07",
+   "response_text": "공단은 4일 오전 11시부터 서버 차단·격리 조치를 했고 같은 날 부산시 사이버침해대응센터에 신고했다. 7일 한국인터넷진흥원에 신고했으며 홈페이지 공지와 안내 문자를 발송했다. 접속 기록 등으로 유출 여부와 감염 경위를 조사 중이며 경찰 수사 의뢰 여부를 검토할 예정이다. 대상자와 항목이 특정되면 개별 통지할 예정이다 (기사 기재)",
+   "scale_short": "안내 문자 대상 약 2만 2000명(유출 미확인)",
+   "scale_text": "공단은 휴대전화 번호가 저장된 이용자 약 2만 2000명에게 안내 문자를 발송했다. 한 기사는 이용자 2만여 명의 유출이 우려된다고 표기했고, 다른 기사는 피해 대상자를 특정하기 어렵다고 보도했다 (기사 기재)",
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-07-x9f52f686",
+   "sources": [
+    {
+     "publisher": "www.busan.com",
+     "title": "[단독] 부산시설공단도 뚫렸나…공영주차장 이용자 개인정보 유출 정황",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026120715042554502"
+    },
+    {
+     "publisher": "www.viva100.com",
+     "title": "부산시설공단, 공영주차장 개인정보 유출 의심… 긴급 보안 조치",
+     "url": "https://www.viva100.com/article/20261207500879"
+    }
+   ],
+   "target_text": "부산시설공단이 운영하는 공영주차장 옛 주차정보시스템 서버 이용자로, 대부분 공영주차장 정기권 이용자로 파악됐다 (기사 기재)",
+   "title": "부산시설공단 공영주차장 옛 주차정보시스템 서버 악성코드 감염, 이용자 개인정보 유출 가능성",
+   "updated_at": "2026-12-07T23:04:04Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "NHN클라우드는 12월 7일 홈페이지 공지를 통해 클라우드 서비스에서 외부인의 비인가 접근 및 악성코드 설치에 따른 보안 침해사고가 발생했다고 밝혔다. 침해는 11월 29일부터 12월 5일 사이에 발생했고 회사는 12월 5일 이를 확인했다. 공격자는 엔비디아(NVIDIA) GPU 드라이버의 취약점을 이용해 광주 리전의 컨테이너에 침입한 것으로 파악됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-29",
+     "date_text": "11.29",
+     "label": "최초 침입 시도 추정(오전 5시25분경)"
+    },
+    {
+     "date_iso": "2026-12-05",
+     "date_text": "12.05",
+     "label": "NHN클라우드가 침해사고 확인"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "홈페이지 공지 및 KISA 신고 사실 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "개인정보 유출 미확인, 일부 인스턴스 외부 통신 흔적",
+   "leaked_items_text": "NHN클라우드는 현재까지 개인정보 유출은 확인되지 않았다고 밝혔다. 일부 고객 인스턴스에서 외부와 통신한 흔적이 발견됐고, 유출된 것으로 보이는 권한은 삭제 조치됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "NHN클라우드",
+   "reported_date": "2026-12-07",
+   "response_text": "NHN클라우드는 공격에 사용된 외부 서버 IP를 차단하고, 침해가 확인된 운영 관리 도구의 API를 중지했으며, 공격 경유 노드를 전원 차단 후 격리했다. 보안 패치를 적용하고 유출된 것으로 보이는 권한을 삭제했으며 인증정보를 교체했다. 한국인터넷진흥원(KISA)에 침해사고를 신고했고 피해 고객사에 개별 통지와 가이드를 제공 중이다. 다른 고객사에는 공격 관련 IP 2곳과의 통신 이력 확인을 요청했고, 피해구제 접수 창구를 운영한다. (기사 기재)",
+   "scale_short": "일부 하이퍼바이저·고객 인스턴스, 피해 규모 조사 중",
+   "scale_text": "일부 하이퍼바이저가 악성코드에 감염됐고 그 위의 고객 인스턴스 일부에서 외부 통신 흔적이 나왔다. 구체적인 침투 경로, 원인, 피해 규모는 조사 중이다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-07-x9d24abac",
+   "sources": [
+    {
+     "publisher": "www.nocutnews.co.kr",
+     "title": "NHN클라우드 광주 국가 AI데이터센터 해킹…일부 고객 서버 피해",
+     "url": "https://www.nocutnews.co.kr/news/6617920"
+    },
+    {
+     "publisher": "biz.heraldcorp.com",
+     "title": "NHN클라우드 광주 데이터센터 해킹…“피해 규모 조사 중”",
+     "url": "https://biz.heraldcorp.com/article/10961107"
+    },
+    {
+     "publisher": "www.newsworks.co.kr",
+     "title": "NHN클라우드 광주 데이터센터 해킹 피해…KISA에 신고",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905784"
+    },
+    {
+     "publisher": "www.mdtoday.co.kr",
+     "title": "NHN클라우드, 외부 해킹으로 광주 데이터센터 뚫려",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629897"
+    },
+    {
+     "publisher": "www.boannews.com",
+     "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147808"
+    }
+   ],
+   "target_text": "NHN클라우드 광주 데이터센터(광주 리전)의 컨테이너, 악성코드에 감염된 일부 하이퍼바이저, 그 위에서 구동되던 일부 고객 인스턴스(가상 서버)가 영향을 받았다. (기사 기재)",
+   "title": "NHN클라우드 광주 데이터센터 침해사고",
+   "updated_at": "2026-12-07T23:04:02Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "7일 금융투자업계에 따르면 해킹 피해가 확인된 국내 증권사 5곳의 개인정보 유출 규모는 약 9만9400명이다. 삼성증권은 홈페이지 고객의 소리(VOC) 게시판 해킹으로 유출이 발생했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "금융투자업계 집계 기준 증권사 5곳 유출 규모 약 9만9400명 확인"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·연락처, 계좌번호, 신분증 번호, 계좌비밀번호 등",
+   "leaked_items_text": "대신증권은 고객명, 주소, 이메일, 은행명, 계좌번호 등 8개 항목(계좌번호와 휴대전화번호는 암호화 상태)이 유출됐다. 삼성증권은 이름, 연락처, 주소, 주민등록번호, 여권번호, 외국인등록번호, 계좌번호, 카드번호, 거래내역 및 잔고, 계좌비밀번호, HTS 아이디, 임직원 사번이 유출됐다. NH투자증권은 이름, 계좌번호, 계좌종류가 유출됐다. (기사 기재)",
+   "notices": [],
+   "org_name": "증권사 5곳(대신증권·미래에셋증권·삼성증권·NH투자증권·한양증권)",
+   "reported_date": "2026-12-07",
+   "response_text": "해당 증권사들은 추가 보안점검과 피해 모니터링 등 후속 대응을 하고 있다. 대신증권과 삼성증권은 피해 고객에게 각각 1만원과 3만원의 지원금을 지급하고, 한 달간 주식거래 수수료 면제와 1년간 최대 1000만원을 보장하는 금융사기 피해 보험 가입을 지원하기로 했다. (기사 기재)",
+   "scale_short": "증권사 5곳 약 9만9400명",
+   "scale_text": "전체 약 9만9400명이다. 대신증권 3만8490명(전원 고객), 미래에셋증권 3만8270명(임직원·퇴직자·외주직원 3만5255명, 고객 약 3800명), 삼성증권 1만3895명(최초 발표 8241명), NH투자증권 7961명(최초 5102명에 고객 2859명 추가), 한양증권 31건이다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-07-x658e9342",
+   "sources": [
+    {
+     "publisher": "www.greened.kr",
+     "title": "[증권가 연쇄 해킹 上] 증권사 해킹 피해 10만명 육박…계좌번호부터 신...",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=356617"
+    }
+   ],
+   "target_text": "대신증권 고객, 미래에셋증권 임직원·퇴직자·외주직원 및 고객, 삼성증권, NH투자증권, 한양증권의 고객 및 임직원 정보가 대상이다. (기사 기재)",
+   "title": "증권사 5곳 연쇄 해킹, 개인정보 유출 규모 약 9만9400명",
+   "updated_at": "2026-12-07T23:04:03Z"
+  },
+  {
    "category": "vendor",
    "confirmed_date": null,
    "confirmed_text": "DHL 본사가 위탁한 임직원 만족도 설문조사(EOS) 수탁업체 시스템에 권한 없는 제3자가 8월 29일부터 10월 8일 사이 무단 접근해 DHL코리아 임직원 개인정보를 포함한 정보를 일부 다운로드했고, 별도로 교육관리 시스템(CIS Portal) 운영 DB에도 11월 6일과 9~10일 무단 접근이 있었다. (기사 기재)",
@@ -73,6 +382,301 @@
    "target_text": "DHL코리아 소속 임직원. 설문조사(EOS) 수탁 외부업체 시스템과 DHL 본사 교육관리 시스템(CIS Portal) 위탁 운영사 DHL 인포메이션 서비스의 운영 DB가 대상이었다. (기사 기재)",
    "title": "DHL코리아 임직원 개인정보 두 차례 유출",
    "updated_at": "2026-12-06T23:13:25Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "정기결제 등록·관리 솔루션 기업 페이소프트에서 외부 침입이 11월 28일부터 29일 새벽 사이 발생했다. 회사는 11월 30일 이상 접근을 탐지했고 같은 날 오후 8시 45분경 결제 동의서 이미지 파일이 열람된 사실을 확인했다. 공격자는 계정 찾기·비밀번호 재설정 절차를 악용해 일부 계정에 접근한 뒤 동의서 파일 이미지를 취득한 것으로 파악됐다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-11-28",
+     "date_text": "11.28",
+     "label": "외부 침입 발생(11월 28일~29일 새벽)"
+    },
+    {
+     "date_iso": "2026-11-30",
+     "date_text": "11.30",
+     "label": "이상 접근 탐지, 오후 8시 45분경 동의서 이미지 파일 열람 확인"
+    },
+    {
+     "date_iso": "2026-12-01",
+     "date_text": "12.01",
+     "label": "홈페이지 최초 안내 게시, 침입 경로 차단·2차 인증 적용, KISA·개인정보보호위원회 신고"
+    },
+    {
+     "date_iso": "2026-12-02",
+     "date_text": "12.02",
+     "label": "이용기관(가맹점)에 유출 대상 공지, 홈페이지 내용 수정"
+    },
+    {
+     "date_iso": "2026-12-03",
+     "date_text": "12.03",
+     "label": "전체 납부자 대상 개별 안내 문자 발송 완료, 개인정보 유출 사실 통지 게시"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "정기결제 동의서 이미지(성명·생년월일·연락처·카드정보)",
+   "leaked_items_text": "정기결제 동의서 이미지이며, 작성 내용에 따라 성명, 생년월일, 연락처, 카드번호·카드 유효기간 등 결제정보와 그 밖의 기재 개인정보가 포함돼 있을 수 있다. 카드 보안코드(CVC)와 결제 비밀번호는 동의서와 자사 시스템에 존재하지 않는다고 회사는 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "페이소프트",
+   "reported_date": "2026-12-07",
+   "response_text": "회사는 12월 1일 침입 경로 차단, 보안 강화, 이용기관 전체 2차 인증 적용 등 긴급 조치를 마치고 한국인터넷진흥원(KISA)과 개인정보보호위원회에 유출 신고를 접수했다. 12월 2일 이용기관(가맹점)에 유출 대상을 공지했고 12월 3일 유출이 확인된 전체 납부자에게 개별 안내 문자(SMS) 발송을 완료했다. 동의 증빙 이미지는 이용기관이 결제기관에서 직접 확인하는 방식으로 바꾸고, 결제기관 전송 후 페이소프트 시스템에서는 삭제하도록 보관 체계를 변경했다. (기사 기재)",
+   "scale_short": "6,694명(조사에 따라 변동 가능)",
+   "scale_text": "유출 규모는 이용기관별 0~555명, 전체 6,694명이며 조사 결과에 따라 변동될 수 있다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-07-x36d2a24a",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "페이소프트, 해킹으로 6,694명 유출 ···결제 동의서 이미지 노출",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028555"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "청소년 언론 토끼풀, 후원자 정보 유출 …페이소프트·효성에프엠에스 경...",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028556"
+    },
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "페이소프트 결제 동의서 해킹 노출···납부자 6,694명 개인정보 유실 ...",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42090"
+    }
+   ],
+   "target_text": "페이소프트 정기결제(자동이체·카드) 이용기관의 납부자 6,694명이다. (기사 기재)",
+   "title": "페이소프트 정기결제 동의서 이미지 6,694명분 유출",
+   "updated_at": "2026-12-07T23:04:03Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "재단법인 행복ICT 서버에서 외부 비인가 접근에 따른 침해 정황과, 회원·판매자(생산자)·관리자 개인정보가 담긴 DB 덤프 파일이 서버 내부에 생성된 사실이 확인되었다. 실제 외부 반출 여부는 확인되지 않았으며 한국인터넷진흥원(KISA) 등과 정밀 조사 중이다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "행복ICT가 외부 비인가 접근에 따른 서버 침해 정황을 인지"
+    },
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "행복ICT가 KISA에 침해사고 신고"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "행복ICT가 세종로컬푸드에 사고 발생 사실을 통보(오후 2시 31분경)"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "행복ICT·세종로컬푸드가 침해 경위, 대상 항목, 대응 계획을 공개"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·연락처·주소·생년월일, 정산계좌, 관리자 계정정보",
+   "leaked_items_text": "회원은 이름, 전화번호, 주소, 생년월일이다. 판매자(생산자)는 이름, 전화번호, 주소와 정산 계좌 정보(은행명, 계좌번호, 예금주)이다. 관리자는 아이디, 암호화된 비밀번호, 전화번호이다. 신용카드 정보, 주민등록번호, 평문 비밀번호는 포함되지 않았다 (기사 기재).",
+   "notices": [],
+   "org_name": "재단법인 행복ICT",
+   "reported_date": "2026-12-07",
+   "response_text": "행복ICT는 12월 4일 KISA에 침해사고를 신고했고, 비인가 접근 경로 차단, 시스템 계정 비밀번호 전면 교체, 보안 취약점 긴급 점검을 진행했다. 세종로컬푸드는 정보주체별 안내문자 발송, 관리자 계정 보안 강화, 2차 피해 예방, 수탁업체 보안조치 이행 확인과 재발방지 대책 마련을 추진한다고 밝혔다. 기사 간 시각 표기가 다르며, 한 기사는 12월 4일 오후 8시 35분경 인지, 다른 기사는 12월 4일 밤 11시 58분 KISA 신고 접수로 적었다 (기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-07-x2e059795",
+   "sources": [
+    {
+     "publisher": "www.globale.co.kr",
+     "title": "행복 ICT, 서버 침해로 개인정보 유출 정황 발생",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42097"
+    },
+    {
+     "publisher": "www.ccnnews.co.kr",
+     "title": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
+     "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419083"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028573"
+    },
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028574"
+    },
+    {
+     "publisher": "news.kbs.co.kr",
+     "title": "세종로컬푸드 개인정보 유출 정황…“2차 피해 주의”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732452"
+    }
+   ],
+   "target_text": "세종로컬푸드 및 2022년 서비스가 종료된 김포로컬푸드의 일반 회원, 판매자(생산자), 관리자 (기사 기재).",
+   "title": "행복ICT 서버 침해, 회원·판매자·관리자 개인정보 DB 덤프 파일 생성 정황",
+   "updated_at": "2026-12-07T23:04:04Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "LG CNS는 12월 6일 자사가 운영하는 일부 LG 계열사 클라우드PC(VDI) 환경에서 사이버 침해 의심 정황을 확인했고, 12월 7일 입장문을 냈다. 기사는 계열사 임직원 클라우드PC를 통합 관리하는 서버에서 외부 해킹 흔적이 발견된 것으로 보도했다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "LG CNS, 클라우드PC 환경에서 사이버 침해 의심 정황 확인 및 관계 기관 신고"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "LG CNS 입장문 발표, 계열사 임직원 클라우드PC 접속 일시 중단"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "유출 확인되지 않음(조사 중)",
+   "leaked_items_text": "LG CNS는 현재까지 개인정보 및 고객 정보 유출은 확인되지 않았다고 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "LG CNS",
+   "reported_date": "2026-12-07",
+   "response_text": "LG CNS는 해당 시스템을 즉시 차단하고 계열사 임직원의 클라우드PC 접속을 일시 중단했다. 한국인터넷진흥원(KISA) 등 관계 기관에 신고했고 비상 대응 체계를 가동해 원인과 영향 범위를 파악 중이다. LG CNS를 포함한 일부 계열사 시스템은 복구돼 운영 중이다. (기사 기재)",
+   "scale_short": "영향 범위 파악 중",
+   "scale_text": "구체적인 영향 범위는 파악 중이며, 현재 LG CNS 클라우드PC를 이용하는 계열사 명단과 피해 범위는 기사에서 확인되지 않았다. LG에너지솔루션 사이버 공격과의 연관성도 확인되지 않았다. (기사 기재)",
+   "sector": "it",
+   "sector_tags": [],
+   "slug": "2026-12-07-x2c679837",
+   "sources": [
+    {
+     "publisher": "www.businesspost.co.kr",
+     "title": "LGCNS, 일부 LG 계열사 클라우드PC 사이버 침해 의심 정황 확인",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453877"
+    },
+    {
+     "publisher": "www.ftoday.co.kr",
+     "title": "LG CNS, 클라우드PC 사이버침해 의심 정황…\"비상 대응체계 가동\"",
+     "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371451"
+    },
+    {
+     "publisher": "www.jasm.co.kr",
+     "title": "LG CNS, 클라우드PC 관리 서버 해킹 흔적…접속 일시 중단",
+     "url": "https://www.jasm.co.kr/news/view/327635/?sc=Naver"
+    },
+    {
+     "publisher": "www.industrynews.co.kr",
+     "title": "LG CNS, 계열사 클라우드PC 침해 의심에 접속 차단…일부 복구",
+     "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90994"
+    },
+    {
+     "publisher": "www.newspost.kr",
+     "title": "LG CNS \"LG 계열사 클라우드PC 사이버 침해 정황\"",
+     "url": "https://www.newspost.kr/news/articleView.html?idxno=228170"
+    }
+   ],
+   "target_text": "LG CNS가 일부 LG 계열사에 제공하는 클라우드PC(가상 데스크톱 인프라) 통합 관리 서버이다. (기사 기재)",
+   "title": "LG CNS 계열사 클라우드PC 관리 서버 외부 침해 정황",
+   "updated_at": "2026-12-07T23:04:03Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "LF는 12월 4일 오후 2시 1분경 외부 제3자의 LF몰 개인정보처리시스템 비인가 접근이 발생했으며 같은 날 이를 확인했다고 12월 7일 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "외부 제3자 비인가 접근 발생 및 확인, 접근 경로(IP) 차단 등 긴급 보안조치"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "LF몰 공지를 통해 개인정보 유출 사실 공개"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "아이디, 암호화 비밀번호, 이름, 생년월일, 연락처 등 7종",
+   "leaked_items_text": "아이디, 암호화된 비밀번호, 이름, 생년월일, 휴대전화번호, 성별, 이메일주소 등 7개 항목 (기사 기재)",
+   "notices": [],
+   "org_name": "LF(LF몰)",
+   "reported_date": "2026-12-07",
+   "response_text": "LF몰은 비인가 접근 경로(IP)를 차단하는 긴급 보안조치를 완료했고, 개인정보보호위원회·한국인터넷진흥원(KISA)·수사기관에 신고했으며, 전담 대응 조직을 구성해 전체 시스템 긴급 점검을 실시했다. 고객에게 비밀번호 재설정과 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경을 안내했다. (기사 기재)",
+   "scale_short": "15만3,376명",
+   "scale_text": "한국일보는 현재까지 파악된 유출 규모를 15만3,376명으로 보도했다. 내외경제TV와 헤럴드경제는 공지에 유출 규모가 기재되지 않았다고 보도했다. 2차 피해 사례는 확인되지 않았다고 한국일보가 전했다. (기사 기재)",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-07-x2093b03e",
+   "sources": [
+    {
+     "publisher": "www.nbntv.co.kr",
+     "title": "LF몰 개인정보 7종 유출 , IP 차단·긴급 점검",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028558"
+    },
+    {
+     "publisher": "biz.heraldcorp.com",
+     "title": "LF몰도 뚫렸다…‘ 개인정보 보물창고’ 유통기업 유출 잔혹사 [비즈360]",
+     "url": "https://biz.heraldcorp.com/article/10961703"
+    },
+    {
+     "publisher": "www.hankookilbo.com",
+     "title": "LF몰도 고객 15만여 명 개인정보 유출 … 이름·생년월일·연락처 등",
+     "url": "https://www.hankookilbo.com/news/article/A2026120717490002610?did=NA"
+    },
+    {
+     "publisher": "imnews.imbc.com",
+     "title": "LF몰 개인정보 유출 사고‥아이디·휴대전화 번호 등 7개 항목",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871578_36932.html"
+    },
+    {
+     "publisher": "www.m-i.kr",
+     "title": "LF몰, 고객 15만명 개인정보 유출 …유통업계 보안 사고 잇따라",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2028083"
+    }
+   ],
+   "target_text": "LF가 운영하는 온라인 쇼핑몰 LF몰의 고객 (기사 기재)",
+   "title": "LF몰 외부 제3자 비인가 접근으로 고객 개인정보 유출",
+   "updated_at": "2026-12-07T23:04:02Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "대웅그룹은 지난달 30일 일부 시스템에서 허가받지 않은 접근 정황을 처음 탐지했고, 이달 3일 조사 과정에서 개인정보가 유출됐을 가능성을 알게 됐다고 안내했다. 정보가 실제로 열람됐는지, 외부로 반출됐는지는 조사 중이다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-11-30",
+     "date_text": "11.30",
+     "label": "일부 시스템에서 허가받지 않은 접근 정황 처음 탐지"
+    },
+    {
+     "date_iso": "2026-12-03",
+     "date_text": "12.03",
+     "label": "조사 과정에서 개인정보 유출 가능성 인지"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "제약·바이오업계를 통해 안내 문자메시지 발송 사실 보도"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "유출 항목 미확정, 임직원·협력사 정보 보관 시스템",
+   "leaked_items_text": "실제 유출 항목은 확정되지 않았다. 회사는 아래 목록이 조사 대상 시스템에 보관돼 있던 항목이라고 설명했다. 임직원 정보는 이름, 사번, 소속, 직위, 재직 상태, 비용센터, 입사일, 퇴사일, 이메일, 휴대전화번호이다. 접속 기록은 통합 로그인 아이디, 개인별 권한 정보, 권한 부여 이력, 접속 IP 주소이다. 일부 시스템에는 해시 처리된 비밀번호 정보가 있었다. 웹서버에서는 협력사·거래처 관계자의 이름, 이메일, 휴대전화번호가 확인됐다 (기사 기재).",
+   "notices": [],
+   "org_name": "대웅그룹",
+   "reported_date": "2026-12-07",
+   "response_text": "대웅그룹은 일부 시스템을 네트워크에서 분리하고 침입 경로를 차단했으며 보안 설정을 강화했다. 외부 전문기관과 함께 원인과 범위를 조사 중이다. 송금이나 계약 변경을 요구하는 연락을 받으면 기존 공식 연락처로 확인하고, 수상한 첨부파일과 링크는 열지 말 것을 안내했다 (기사 기재).",
+   "scale_short": "규모 미공개",
+   "scale_text": "유출 규모와 공격 주체는 아직 공개되지 않았다 (기사 기재).",
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-07-x20181acd",
+   "sources": [
+    {
+     "publisher": "www.dt.co.kr",
+     "title": "[단독] 대웅그룹 임직원·협력사 개인정보 유출 가능성…시스템에 외부...",
+     "url": "https://www.dt.co.kr/article/12099245"
+    }
+   ],
+   "target_text": "대웅그룹 재직자와 퇴직자, 협력사와 거래처 관계자에게 안내 문자메시지를 보냈다. 어느 계열사의 시스템인지는 공개되지 않았다 (기사 기재).",
+   "title": "대웅그룹 전산 시스템 비인가 접근 정황 발견, 개인정보 유출 여부 조사 중",
+   "updated_at": "2026-12-07T23:04:02Z"
   },
   {
    "category": "hacking",

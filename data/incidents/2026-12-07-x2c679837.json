@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "LG CNS는 12월 6일 자사가 운영하는 일부 LG 계열사 클라우드PC(VDI) 환경에서 사이버 침해 의심 정황을 확인했고, 12월 7일 입장문을 냈다. 기사는 계열사 임직원 클라우드PC를 통합 관리하는 서버에서 외부 해킹 흔적이 발견된 것으로 보도했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-06",
+   "date_text": "12.06",
+   "label": "LG CNS, 클라우드PC 환경에서 사이버 침해 의심 정황 확인 및 관계 기관 신고"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "LG CNS 입장문 발표, 계열사 임직원 클라우드PC 접속 일시 중단"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "유출 확인되지 않음(조사 중)",
+ "leaked_items_text": "LG CNS는 현재까지 개인정보 및 고객 정보 유출은 확인되지 않았다고 밝혔다. (기사 기재)",
+ "notices": [],
+ "org_name": "LG CNS",
+ "reported_date": "2026-12-07",
+ "response_text": "LG CNS는 해당 시스템을 즉시 차단하고 계열사 임직원의 클라우드PC 접속을 일시 중단했다. 한국인터넷진흥원(KISA) 등 관계 기관에 신고했고 비상 대응 체계를 가동해 원인과 영향 범위를 파악 중이다. LG CNS를 포함한 일부 계열사 시스템은 복구돼 운영 중이다. (기사 기재)",
+ "scale_short": "영향 범위 파악 중",
+ "scale_text": "구체적인 영향 범위는 파악 중이며, 현재 LG CNS 클라우드PC를 이용하는 계열사 명단과 피해 범위는 기사에서 확인되지 않았다. LG에너지솔루션 사이버 공격과의 연관성도 확인되지 않았다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-07-x2c679837",
+ "sources": [
+  {
+   "publisher": "www.businesspost.co.kr",
+   "title": "LGCNS, 일부 LG 계열사 클라우드PC 사이버 침해 의심 정황 확인",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453877"
+  },
+  {
+   "publisher": "www.ftoday.co.kr",
+   "title": "LG CNS, 클라우드PC 사이버침해 의심 정황…\"비상 대응체계 가동\"",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371451"
+  },
+  {
+   "publisher": "www.jasm.co.kr",
+   "title": "LG CNS, 클라우드PC 관리 서버 해킹 흔적…접속 일시 중단",
+   "url": "https://www.jasm.co.kr/news/view/327635/?sc=Naver"
+  },
+  {
+   "publisher": "www.industrynews.co.kr",
+   "title": "LG CNS, 계열사 클라우드PC 침해 의심에 접속 차단…일부 복구",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90994"
+  },
+  {
+   "publisher": "www.newspost.kr",
+   "title": "LG CNS \"LG 계열사 클라우드PC 사이버 침해 정황\"",
+   "url": "https://www.newspost.kr/news/articleView.html?idxno=228170"
+  }
+ ],
+ "target_text": "LG CNS가 일부 LG 계열사에 제공하는 클라우드PC(가상 데스크톱 인프라) 통합 관리 서버이다. (기사 기재)",
+ "title": "LG CNS 계열사 클라우드PC 관리 서버 외부 침해 정황",
+ "updated_at": "2026-12-07T23:04:03Z"
+}

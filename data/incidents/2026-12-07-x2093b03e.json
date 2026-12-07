@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "LF는 12월 4일 오후 2시 1분경 외부 제3자의 LF몰 개인정보처리시스템 비인가 접근이 발생했으며 같은 날 이를 확인했다고 12월 7일 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "외부 제3자 비인가 접근 발생 및 확인, 접근 경로(IP) 차단 등 긴급 보안조치"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "LF몰 공지를 통해 개인정보 유출 사실 공개"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "아이디, 암호화 비밀번호, 이름, 생년월일, 연락처 등 7종",
+ "leaked_items_text": "아이디, 암호화된 비밀번호, 이름, 생년월일, 휴대전화번호, 성별, 이메일주소 등 7개 항목 (기사 기재)",
+ "notices": [],
+ "org_name": "LF(LF몰)",
+ "reported_date": "2026-12-07",
+ "response_text": "LF몰은 비인가 접근 경로(IP)를 차단하는 긴급 보안조치를 완료했고, 개인정보보호위원회·한국인터넷진흥원(KISA)·수사기관에 신고했으며, 전담 대응 조직을 구성해 전체 시스템 긴급 점검을 실시했다. 고객에게 비밀번호 재설정과 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경을 안내했다. (기사 기재)",
+ "scale_short": "15만3,376명",
+ "scale_text": "한국일보는 현재까지 파악된 유출 규모를 15만3,376명으로 보도했다. 내외경제TV와 헤럴드경제는 공지에 유출 규모가 기재되지 않았다고 보도했다. 2차 피해 사례는 확인되지 않았다고 한국일보가 전했다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-07-x2093b03e",
+ "sources": [
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "LF몰 개인정보 7종 유출 , IP 차단·긴급 점검",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028558"
+  },
+  {
+   "publisher": "biz.heraldcorp.com",
+   "title": "LF몰도 뚫렸다…‘ 개인정보 보물창고’ 유통기업 유출 잔혹사 [비즈360]",
+   "url": "https://biz.heraldcorp.com/article/10961703"
+  },
+  {
+   "publisher": "www.hankookilbo.com",
+   "title": "LF몰도 고객 15만여 명 개인정보 유출 … 이름·생년월일·연락처 등",
+   "url": "https://www.hankookilbo.com/news/article/A2026120717490002610?did=NA"
+  },
+  {
+   "publisher": "imnews.imbc.com",
+   "title": "LF몰 개인정보 유출 사고‥아이디·휴대전화 번호 등 7개 항목",
+   "url": "https://imnews.imbc.com/news/2026/econo/article/6871578_36932.html"
+  },
+  {
+   "publisher": "www.m-i.kr",
+   "title": "LF몰, 고객 15만명 개인정보 유출 …유통업계 보안 사고 잇따라",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2028083"
+  }
+ ],
+ "target_text": "LF가 운영하는 온라인 쇼핑몰 LF몰의 고객 (기사 기재)",
+ "title": "LF몰 외부 제3자 비인가 접근으로 고객 개인정보 유출",
+ "updated_at": "2026-12-07T23:04:02Z"
+}

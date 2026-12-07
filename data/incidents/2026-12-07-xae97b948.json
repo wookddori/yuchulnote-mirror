@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "LF몰은 지난 4일 오후 2시 1분께 외부 제3자가 개인정보처리시스템에 인가 없이 접근한 사실이 확인됐다고 7일 공지했다. 구체적인 침입 경로는 공지에 명시되지 않았다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "오후 2시 1분께 제3자가 LF몰 개인정보처리시스템에 비인가 접근한 사실 확인"
+  },
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "LF몰이 개인정보 유출 사실을 고객에게 공지"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "아이디, 암호화 비밀번호, 이름, 생년월일, 휴대전화번호 등 7개 항목",
+ "leaked_items_text": "아이디, 암호화된 비밀번호, 이름, 생년월일, 휴대전화번호, 성별, 이메일 주소 등 7개 항목이며 고객별로 유출된 정보의 범위는 다르다. (기사 기재)",
+ "notices": [],
+ "org_name": "LF몰(LF)",
+ "reported_date": "2026-12-07",
+ "response_text": "LF몰은 비인가 접근 IP를 차단했고 개인정보보호위원회, 한국인터넷진흥원(KISA), 수사기관에 신고했다. 전담 대응 조직을 구성하고 전체 시스템에 대한 긴급 보안점검을 실시했다. 고객에게 비밀번호 재설정과 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경, 출처 불분명한 전화·문자·이메일 주의를 안내했고 피해 구제 절차와 접수처를 안내했다. 현재까지 확인된 2차 피해는 없다고 밝혔다. (기사 기재)",
+ "scale_short": "고객 15만3376명(메가경제 보도)",
+ "scale_text": "메가경제는 고객 15만3376명의 개인정보가 유출됐다고 보도했다. 연합뉴스와 M이코노미뉴스는 유출 규모가 공지에 명시되지 않았다고 보도했다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-07-xae97b948",
+ "sources": [
+  {
+   "publisher": "www.megaeconomy.co.kr",
+   "title": "15만명 개인 정보 털렸는데…LF, 사고 원인·보상책 빠진 ‘반쪽 안내’...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596316752082"
+  },
+  {
+   "publisher": "www.yna.co.kr",
+   "title": "LF몰 개인 정보 유출 사고…아이디·휴대전화번호 등 7개 항목",
+   "url": "https://www.yna.co.kr/view/AKR20261207128000030?input=1195m"
+  },
+  {
+   "publisher": "www.m-economynews.com",
+   "title": "LF몰, 외부 불법 접근으로 고객 개인정보 유출 ...당국 신고",
+   "url": "https://www.m-economynews.com/news/article.html?no=74084"
+  },
+  {
+   "publisher": "www.daejonilbo.com",
+   "title": "LF몰도 털렸다… 휴대폰 번호 등 15만 명 개인정보 유출",
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2319115"
+  },
+  {
+   "publisher": "www.jemin.com",
+   "title": "LF몰 개인정보 유출 사고…고객 15만 3,376명 정보 외부 노출",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850653"
+  }
+ ],
+ "target_text": "패션기업 LF가 운영하는 온라인 쇼핑몰 LF몰의 고객이다. (기사 기재)",
+ "title": "LF몰 외부인 비인가 접근으로 고객 개인정보 유출",
+ "updated_at": "2026-12-07T23:04:03Z"
+}
