@@ -3,6 +3,315 @@
   {
    "category": "hacking",
    "confirmed_date": null,
+   "confirmed_text": "NHN페이코는 외부인의 비인가 접근으로 개인정보 침해 사고가 발생했다고 2026년 12월 8일 밝혔다. 지난달 29일 공격자가 페이코가 사용하는 인프라 서비스의 소프트웨어 취약점을 악용해 관리자 권한을 확보했고, 이후 서버 관리 영역에 악성 프로그램을 설치했으며, 12월 5일 오후 저장된 개인정보가 외부로 유출됐다(기사 기재). 회사가 유출 사실을 확인한 시점은 한 기사에는 6일로 적혀 있다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-11-29",
+     "date_text": "11.29",
+     "label": "공격자가 인프라 서비스 소프트웨어 취약점을 악용해 관리자 권한 확보"
+    },
+    {
+     "date_iso": "2026-12-05",
+     "date_text": "12.05",
+     "label": "저장된 개인정보 외부 유출"
+    },
+    {
+     "date_iso": "2026-12-06",
+     "date_text": "12.06",
+     "label": "NHN페이코가 유출 사실 확인(MTN 기사 기재)"
+    },
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "NHN페이코 사고 공개, 피해 고객 문자 안내 시작"
+    },
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "금융감독원 현장점검 착수(14일까지 예정)"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "이름·주소·연락처·계좌번호, 일부 주민번호·신분증 사본",
+   "leaked_items_text": "개인회원은 이름, 주소, 휴대전화번호, 계좌번호가 유출됐고 일부 회원은 주민등록번호와 신분증 사본 이미지가 포함됐다. 연계정보(CI), 생년월일, 성별, 국적은 암호화되지 않은 상태로 유출됐고 일부 회원의 직장 정보, 자금 출처, 거래 목적도 포함됐다. 가맹점회원은 담당자 연락처, 이메일, 정산 계좌번호가 유출됐고 일부는 사업장 및 대표자 자택 주소, 연락처, 주민등록번호가 포함됐다. 대표자 이름, 정산 계좌 은행·예금주명, 개인사업자의 사업자등록번호와 상호는 암호화되지 않은 상태로 유출됐다. 로그인 아이디와 비밀번호, 결제 비밀번호, 카드 정보, 암호화 키는 유출되지 않은 것으로 조사됐다(기사 기재).",
+   "notices": [],
+   "org_name": "NHN페이코",
+   "reported_date": "2026-12-08",
+   "response_text": "NHN페이코는 사고 인지 직후 외부 공격 서버와의 통신을 차단하고 침해 장비를 격리했으며, 금융위원회와 금융감독원에 보고하고 개인정보보호위원회에 신고했다. 피해 고객에게 12월 8일부터 문자메시지로 개별 안내하고 있다. 금융감독원은 12월 8일부터 14일까지 현장점검을 진행할 예정이다. 대표이사는 사과문에서 원인과 피해 범위를 규명하고 피해 고객 지원과 보상 절차를 진행하겠다고 밝혔다(기사 기재).",
+   "scale_short": "약 606만명",
+   "scale_text": "약 606만명(개인회원 약 570만명, 가맹점회원 약 36만명)(기사 기재).",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-08-xf6e32c28",
+   "sources": [
+    {
+     "publisher": "www.kukinews.com",
+     "title": "페이코 해킹에 606만명 정보 유출 …생년월일·국적 등 포함",
+     "url": "https://www.kukinews.com/article/view/kuk202612080188?mtm_campaign=naver"
+    },
+    {
+     "publisher": "www.fnnews.com",
+     "title": "페이코 개인정보 606만명 유출",
+     "url": "https://www.fnnews.com/news/202612081813268231"
+    },
+    {
+     "publisher": "news.mtn.co.kr",
+     "title": "금감원, NHN페이코 정보 유출 현장점검 착수",
+     "url": "https://news.mtn.co.kr/article/2026120818125278292"
+    },
+    {
+     "publisher": "www.hani.co.kr",
+     "title": "NHN페이코 606만명 정보 유출 …광주 AIDC ‘GPU 구멍’ 타고 판교까지",
+     "url": "https://www.hani.co.kr/arti/economy/it/1291093.html"
+    },
+    {
+     "publisher": "www.hankyung.com",
+     "title": "페이코 600만명 정보 유출 …신분증 사본·주민번호 털려",
+     "url": "https://www.hankyung.com/article/2026120875021"
+    }
+   ],
+   "target_text": "간편결제 서비스 페이코의 개인회원 약 570만명과 가맹점회원 약 36만명이다(기사 기재).",
+   "title": "NHN페이코 간편결제 서비스 페이코 개인정보 약 606만명 유출",
+   "updated_at": "2026-12-08T11:30:31Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "지난달 인공지능(AI) 에이전트를 활용한 것으로 추정되는 해킹 공격이 두 차례 발생해 정보가 유출되었고, 두 공격은 2주 간격으로 발생했다(기사 기재).",
+   "events": [
+    {
+     "date_iso": null,
+     "date_text": "11월",
+     "label": "AI 에이전트 활용 추정 해킹 공격 두 차례 발생(2주 간격)"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.7",
+     "label": "금융감독원 TF 제주은행 현장 점검 시작"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": null,
+   "leaked_items_text": null,
+   "notices": [],
+   "org_name": "제주은행",
+   "reported_date": "2026-12-08",
+   "response_text": "금융감독원 '금융권 해킹 사고 대응 및 긴급 점검반' TF가 12월 7일부터 제주은행 현장 점검을 진행하고 있으며, 피해 현황과 보안 체계의 보완 필요 사항을 살펴보고 있다. TF는 은행·금융투자검사국 등에서 파견된 10명으로 구성되었다(기사 기재).",
+   "scale_short": "법인 고객·협력사 직원 약 30명",
+   "scale_text": "법인 고객과 협력사 직원 약 30명의 정보가 유출되었다(기사 기재).",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-08-xa7d308c2",
+   "sources": [
+    {
+     "publisher": "www.sedaily.com",
+     "title": "금감원, 정보유출 제주은행 현장점검",
+     "url": "https://www.sedaily.com/article/20124212"
+    }
+   ],
+   "target_text": "제주은행 법인 고객 시스템(기사 기재).",
+   "title": "제주은행 법인 고객 시스템 해킹 두 차례, 고객·협력사 직원 약 30명 정보 유출",
+   "updated_at": "2026-12-08T11:30:32Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "한국예탁결제원은 12월 8일 증권대행 홈페이지에서 외부 해킹 정황을 확인하고 긴급 차단에 나섰다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "증권대행 홈페이지 외부 해킹 정황 확인 및 긴급 차단, 사실 공표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "일부 개인주주의 주소 정보",
+   "leaked_items_text": "일부 개인주주의 주소 정보가 유출된 정황이 확인되었다. (기사 기재)",
+   "notices": [],
+   "org_name": "한국예탁결제원",
+   "reported_date": "2026-12-08",
+   "response_text": "증권대행 홈페이지를 긴급 차단하였고, 다른 홈페이지에 대한 침해 시도는 방어한 것으로 파악하여 추가 점검 중이다. 관계 기관에 사실관계를 통보하였으며, 피해 주주가 확인되는 대로 개별 통지할 예정이다. (기사 기재)",
+   "scale_short": "규모·대상 파악 중",
+   "scale_text": "정확한 규모와 대상은 파악 중이다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-08-x89c0af2a",
+   "sources": [
+    {
+     "publisher": "www.sedaily.com",
+     "title": "예탁원도 해킹… 증권사 이어 자본시장 인프라망 ‘보안 비상’",
+     "url": "https://www.sedaily.com/article/20124315"
+    },
+    {
+     "publisher": "www.wowtv.co.kr",
+     "title": "예탁결제원 증권대행 홈페이지 해킹",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080151&t=NN"
+    },
+    {
+     "publisher": "www.4th.kr",
+     "title": "한국예탁결제원도 뚫렸다…자본시장 해킹 피해 확산",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2123739"
+    },
+    {
+     "publisher": "www.jemin.com",
+     "title": "한국예탁결제원 해킹 피해… 개인 주주 주소 유출 , 증권대행 사이트 폐쇄",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850846"
+    },
+    {
+     "publisher": "www.e-science.co.kr",
+     "title": "한국예탁결제원, 증권대행 시스템 해킹 정황 포착…외부 침입 경로 조사",
+     "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141793"
+    }
+   ],
+   "target_text": "한국예탁결제원 증권대행 홈페이지로, 예탁원을 명의개서대리인으로 선임한 회사와 주주가 배당금 조회 등에 이용하는 창구이다. (기사 기재)",
+   "title": "한국예탁결제원 증권대행 홈페이지 해킹, 개인주주 주소 정보 유출 정황",
+   "updated_at": "2026-12-08T11:30:32Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "투믹스는 12월 3일 오전 9시께 외부 공격에 따른 서비스 오류를 인지하고 긴급 점검에 들어갔으며, 약 6시간 뒤인 당일 오후 3시께 서비스를 정상화했다(기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-03-23",
+     "date_text": "03.23",
+     "label": "한국인터넷진흥원(KISA)으로부터 해킹 시도 정황을 전달받고 내부 업무용 서비스 소스코드 노출 확인"
+    },
+    {
+     "date_iso": "2026-12-03",
+     "date_text": "12.03",
+     "label": "외부 공격에 따른 서비스 오류 인지, 긴급 점검 시작 및 오후 3시께 서비스 정상화"
+    },
+    {
+     "date_iso": "2026-12-04",
+     "date_text": "12.04",
+     "label": "공식 홈페이지에 관련 사실과 회원 보상 방안 공개"
+    },
+    {
+     "date_iso": "2026-12-07",
+     "date_text": "12.07",
+     "label": "긴급 점검 이전 가입 회원에게 10코인씩 지급"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": null,
+   "leaked_items_text": null,
+   "notices": [],
+   "org_name": "투믹스",
+   "reported_date": "2026-12-08",
+   "response_text": "투믹스는 12월 4일 공식 홈페이지를 통해 관련 사실과 회원 보상 방안을 공개했다. 긴급 점검 이전 가입 회원에게 12월 7일 10코인씩(사용기한 한 달) 지급하고, 유효기간이 설정된 이벤트 코인은 사용기한을 하루 연장하거나 점검 중 만료분을 하루 유효기간으로 재지급하기로 했다(기사 기재).",
+   "scale_short": "피해 범위·개인정보 침해 여부 미공개",
+   "scale_text": "이번 외부 공격의 구체적인 방식과 피해 범위, 개인정보 침해 여부는 공개되지 않았다(기사 기재).",
+   "sector": "service",
+   "sector_tags": [],
+   "slug": "2026-12-08-x58f6ae29",
+   "sources": [
+    {
+     "publisher": "www.ddaily.co.kr",
+     "title": "[단독] \" 해킹 정황 1년도 안 돼서 또?\"…투믹스, 외부공격으로 장애",
+     "url": "https://www.ddaily.co.kr/page/view/2026120812174893008"
+    }
+   ],
+   "target_text": "국내 웹툰 플랫폼 '투믹스' 서비스(기사 기재)",
+   "title": "웹툰 플랫폼 투믹스, 외부 공격으로 서비스 장애 발생",
+   "updated_at": "2026-12-08T11:30:32Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
+   "confirmed_text": "현대카드는 12월 8일 오후 12시 외부로부터 공격을 인지한 뒤 가맹점주 개인정보가 유출된 사실을 확인했다고 밝혔다. (기사 기재)",
+   "events": [
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "현대카드, 외부 공격 인지 및 가맹점주 개인정보 유출 확인"
+    },
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "현대카드, 금융감독원 보고 및 개인정보보호위원회 신고"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "가맹점주 성명·연락처·주소·이메일·암호화 계좌번호",
+   "leaked_items_text": "가맹점명, 가맹점 주소, 가맹점 전화번호, 포인트 적립률, 가맹점주의 성명, 휴대전화 및 자택 전화번호, 자택주소, 이메일, 암호화된 계좌번호 등이다. 주민등록번호와 카드 결제정보 등 민감정보에 대한 조회 및 유출은 없었다고 현대카드가 밝혔다. (기사 기재)",
+   "notices": [],
+   "org_name": "현대카드",
+   "reported_date": "2026-12-08",
+   "response_text": "현대카드는 금융감독원에 보고하고 개인정보보호위원회에 신고했으며, 접근에 사용된 IP와 우회접속 IP를 차단하고 보안 모니터링을 강화했다. 해당 가맹점주에게 이메일 및 문자(LMS)로 개별 안내하고, 금전적 피해가 발생한 경우 법령과 절차에 따라 보상할 예정이라고 밝혔다. 또한 이상징후 탐지·차단 체계와 시스템 취약점 점검을 강화할 방침이다. (기사 기재)",
+   "scale_short": "가맹점주 80만명",
+   "scale_text": "가맹점주 80만명의 개인정보가 유출된 것으로 보도되었다. 유출경로는 로그인 없이 사용 가능한 '가맹점별 적립률 조회 페이지'로 기재되었다. (기사 기재)",
+   "sector": "finance",
+   "sector_tags": [],
+   "slug": "2026-12-08-x3b359815",
+   "sources": [
+    {
+     "publisher": "www.inews24.com",
+     "title": "현대카드, 해킹 피해⋯가맹점주 개인정보 80여만건 유출",
+     "url": "http://www.inews24.com/view/2035274"
+    },
+    {
+     "publisher": "www.etnews.com",
+     "title": "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+     "url": "https://www.etnews.com/20261208000468"
+    },
+    {
+     "publisher": "www.chosun.com",
+     "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/08/BOH4VB4HF5D6ZAFRLBOBRL37FY/"
+    },
+    {
+     "publisher": "www.news1.kr",
+     "title": "카드업계도 뚫렸다…현대카드, 해킹에 가맹점주 80만명 정보 유출",
+     "url": "https://www.news1.kr/finance/insurance-card/6380294"
+    },
+    {
+     "publisher": "www.joongang.co.kr",
+     "title": "[속보] 현대카드도 해킹…가맹점주 80만명 정보 유출",
+     "url": "https://www.joongang.co.kr/article/25485733"
+    }
+   ],
+   "target_text": "현대카드 가맹점주 80만명 (기사 기재)",
+   "title": "현대카드 가맹점주 80만명 개인정보 해킹 유출",
+   "updated_at": "2026-12-08T11:30:31Z"
+  },
+  {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "경찰청은 한국인터넷진흥원, 한국사회보장정보원과 함께 랜섬웨어 '나이트스파이어'의 공격 수법과 대응 방안을 담은 보안 권고문을 배포했다고 8일 밝혔다. 공격자는 의료정보시스템과 IT 구축·유지보수 업체의 내부 시스템에 먼저 침투해 원격제어 프로그램을 설치한 뒤, 고객사인 병의원 시스템 접근 권한을 확보해 랜섬웨어를 유포했다. 내부 자료를 사전에 빼돌린 뒤 매출액의 10%를 요구하는 방식이 확인됐다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "경찰청·한국인터넷진흥원·한국사회보장정보원, 나이트스파이어 랜섬웨어 보안 권고문 배포 발표"
+    }
+   ],
+   "investigating": true,
+   "leaked_items_short": "내부 자료(구체 항목 미기재), 의료정보 암호화",
+   "leaked_items_text": "공격자가 내부 자료를 사전에 빼돌린 것으로 확인됐으며, 구체적인 유출 항목은 기사에 기재되지 않았다. 일부 병원에서는 파일 암호화로 환자 의료정보를 확인하지 못했다 (기사 기재).",
+   "notices": [],
+   "org_name": "중소형 병의원(나이트스파이어 랜섬웨어 피해)",
+   "reported_date": "2026-12-08",
+   "response_text": "관계기관은 자체 개발한 복구 프로그램으로 5개 병의원의 암호화 파일 627만여개를 복구했고, 망 분리, 외부 접근 통제, 다중 인증, 백업체계 마련 등을 담은 권고문을 배포했다. 경찰은 FBI 등 외국 수사기관과 협력해 피의자를 수사 중이다 (기사 기재).",
+   "scale_short": "5개 병의원 암호화 파일 627만여개 복구",
+   "scale_text": "자체 개발한 복구 프로그램으로 현재까지 5개 병의원에서 암호화된 파일 627만여개를 복구했다. 전체 피해 병의원 수는 기사에 기재되지 않았다 (기사 기재).",
+   "sector": "medical",
+   "sector_tags": [],
+   "slug": "2026-12-08-x08dd8600",
+   "sources": [
+    {
+     "publisher": "www.gokorea.kr",
+     "title": "동네 병의원 덮친 랜섬웨어 '나이트스파이어'·휴진 속출에 경찰 경고",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=888564"
+    }
+   ],
+   "target_text": "중소형 병의원과 이들의 의료정보시스템 및 IT 구축·유지보수 업체 (기사 기재).",
+   "title": "중소형 병의원 대상 나이트스파이어 랜섬웨어 공격, 협력업체 경유 침투",
+   "updated_at": "2026-12-08T11:30:30Z"
+  },
+  {
+   "category": "hacking",
+   "confirmed_date": null,
    "confirmed_text": "부산디자인진흥원은 12월 3일 외부 공격자가 아시아디자인플랫폼 시스템에 불법 접근해 일부 첨부파일을 무단 다운로드한 사실을 처음 인지했으며, DB와 서버에 대한 비인가 접근 정황도 확인됐다고 밝혔다. (기사 기재)",
    "events": [
     {

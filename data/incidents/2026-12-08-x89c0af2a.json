@@ -1,0 +1,54 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "한국예탁결제원은 12월 8일 증권대행 홈페이지에서 외부 해킹 정황을 확인하고 긴급 차단에 나섰다고 밝혔다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-08",
+   "date_text": "12.08",
+   "label": "증권대행 홈페이지 외부 해킹 정황 확인 및 긴급 차단, 사실 공표"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "일부 개인주주의 주소 정보",
+ "leaked_items_text": "일부 개인주주의 주소 정보가 유출된 정황이 확인되었다. (기사 기재)",
+ "notices": [],
+ "org_name": "한국예탁결제원",
+ "reported_date": "2026-12-08",
+ "response_text": "증권대행 홈페이지를 긴급 차단하였고, 다른 홈페이지에 대한 침해 시도는 방어한 것으로 파악하여 추가 점검 중이다. 관계 기관에 사실관계를 통보하였으며, 피해 주주가 확인되는 대로 개별 통지할 예정이다. (기사 기재)",
+ "scale_short": "규모·대상 파악 중",
+ "scale_text": "정확한 규모와 대상은 파악 중이다. (기사 기재)",
+ "sector": "finance",
+ "sector_tags": [],
+ "slug": "2026-12-08-x89c0af2a",
+ "sources": [
+  {
+   "publisher": "www.sedaily.com",
+   "title": "예탁원도 해킹… 증권사 이어 자본시장 인프라망 ‘보안 비상’",
+   "url": "https://www.sedaily.com/article/20124315"
+  },
+  {
+   "publisher": "www.wowtv.co.kr",
+   "title": "예탁결제원 증권대행 홈페이지 해킹",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080151&t=NN"
+  },
+  {
+   "publisher": "www.4th.kr",
+   "title": "한국예탁결제원도 뚫렸다…자본시장 해킹 피해 확산",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123739"
+  },
+  {
+   "publisher": "www.jemin.com",
+   "title": "한국예탁결제원 해킹 피해… 개인 주주 주소 유출 , 증권대행 사이트 폐쇄",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850846"
+  },
+  {
+   "publisher": "www.e-science.co.kr",
+   "title": "한국예탁결제원, 증권대행 시스템 해킹 정황 포착…외부 침입 경로 조사",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141793"
+  }
+ ],
+ "target_text": "한국예탁결제원 증권대행 홈페이지로, 예탁원을 명의개서대리인으로 선임한 회사와 주주가 배당금 조회 등에 이용하는 창구이다. (기사 기재)",
+ "title": "한국예탁결제원 증권대행 홈페이지 해킹, 개인주주 주소 정보 유출 정황",
+ "updated_at": "2026-12-08T11:30:32Z"
+}
