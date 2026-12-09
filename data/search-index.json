@@ -2,6 +2,43 @@
  "items": [
   {
    "keywords": [
+    "머니박스레밋(MoneyBox",
+    "Remit)"
+   ],
+   "org_name": "머니박스레밋(MoneyBox Remit)",
+   "sector": "finance",
+   "slug": "2026-12-09-xc6b5c7f7",
+   "title": "머니박스레밋 해킹으로 운영자금 무단 이체 및 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "한국과학영재학교"
+   ],
+   "org_name": "한국과학영재학교",
+   "sector": "education",
+   "slug": "2026-12-09-x94bfb26d",
+   "title": "한국과학영재학교 재학생 교내 서버 약 4개월 해킹"
+  },
+  {
+   "keywords": [
+    "SOOP"
+   ],
+   "org_name": "SOOP",
+   "sector": "service",
+   "slug": "2026-12-09-x91c37d38",
+   "title": "SOOP 숲토어 제휴사 관리 시스템 SQL 인젝션 해킹으로 회원 정보 유출"
+  },
+  {
+   "keywords": [
+    "미트박스글로벌"
+   ],
+   "org_name": "미트박스글로벌",
+   "sector": "service",
+   "slug": "2026-12-09-x7dfaf756",
+   "title": "미트박스글로벌 외부 해킹으로 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
     "NHN페이코"
    ],
    "org_name": "NHN페이코",
