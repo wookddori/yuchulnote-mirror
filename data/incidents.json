@@ -310,6 +310,40 @@
    "updated_at": "2026-12-08T11:31:30Z"
   },
   {
+   "category": "vendor",
+   "confirmed_date": null,
+   "confirmed_text": "세종시와 세종 로컬푸드는 싱싱장터 관리 시스템을 위탁 운영하는 업체의 시스템 서버가 외부 공격을 받아 개인정보가 유출된 정황을 확인했다고 밝혔다 (기사 기재).",
+   "events": [
+    {
+     "date_iso": "2026-12-08",
+     "date_text": "12.08",
+     "label": "세종시·세종 로컬푸드, 수탁업체 서버 외부 공격 및 개인정보 유출 정황 확인 발표(기사 게재일)"
+    }
+   ],
+   "investigating": false,
+   "leaked_items_short": "이름, 전화번호, 주소, 정산용 계좌 정보",
+   "leaked_items_text": "이름, 전화번호, 주소, 정산용 계좌 정보 (기사 기재). 신용카드 정보와 주민등록번호는 유출 정황 목록에 포함되지 않는다고 기사에 기재되어 있다 (기사 기재).",
+   "notices": [],
+   "org_name": "세종시 싱싱장터(세종 로컬푸드) 관리 시스템 위탁 운영업체",
+   "reported_date": "2026-12-08",
+   "response_text": "세종시와 세종 로컬푸드는 수탁업체에 대한 관리·감독을 강화하겠다고 밝혔다 (기사 기재).",
+   "scale_short": null,
+   "scale_text": null,
+   "sector": "public",
+   "sector_tags": [],
+   "slug": "2026-12-08-x04360cf0",
+   "sources": [
+    {
+     "publisher": "tjmbc.co.kr",
+     "title": "세종 로컬푸드 시스템 서버 외부 공격으로 개인정보 유출",
+     "url": "https://tjmbc.co.kr/NewsArticle/877780"
+    }
+   ],
+   "target_text": "세종시 지역 먹거리 직매장 싱싱장터의 회원, 관리자, 판매자 (기사 기재).",
+   "title": "세종시 싱싱장터 관리 시스템 위탁 운영업체 서버 외부 공격으로 개인정보 유출 정황",
+   "updated_at": "2026-12-09T00:20:00Z"
+  },
+  {
    "category": "hacking",
    "confirmed_date": null,
    "confirmed_text": "부산디자인진흥원은 12월 3일 외부 공격자가 아시아디자인플랫폼 시스템에 불법 접근해 일부 첨부파일을 무단 다운로드한 사실을 처음 인지했으며, DB와 서버에 대한 비인가 접근 정황도 확인됐다고 밝혔다. (기사 기재)",
