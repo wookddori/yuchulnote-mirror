@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "계단뿌셔클럽은 12월 4일 공식 홈페이지에 '개인정보 유출 및 유출 가능성 안내' 공지를 게시했으며, 11월 24일부터 28일까지 외부인이 앱 서비스 데이터베이스에 무단 접근해 일부 회원의 개인정보가 유출된 사실이 확인됐다(기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-11-24",
+   "date_text": "11.24",
+   "label": "외부인의 앱 서비스 데이터베이스 무단 접근 시작"
+  },
+  {
+   "date_iso": "2026-11-28",
+   "date_text": "11.28",
+   "label": "외부인의 무단 접근 종료"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "홈페이지에 개인정보 유출 및 유출 가능성 안내 공지 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": "유출 항목은 기사에 구체적으로 기재되지 않았다. 이동약자 관련 정보나 위치정보가 유출 대상에 포함됐는지는 추가 확인이 필요하다고 기재됐다(기사 기재).",
+ "notices": [],
+ "org_name": "계단뿌셔클럽",
+ "reported_date": "2026-12-09",
+ "response_text": "12월 4일 공식 홈페이지에 '개인정보 유출 및 유출 가능성 안내' 공지를 게시했다(기사 기재).",
+ "scale_short": "일부 회원 (인원 미공개)",
+ "scale_text": "일부 회원의 개인정보 유출이 확인됐으며, 다른 회원의 유출 가능성도 배제할 수 없다고 기재됐다. 구체적 인원 수는 기사에 없다(기사 기재).",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-09-xa931c15f",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "이동약자 접근성 정보 플랫폼 ‘계단뿌셔클럽’ 해킹…회원 개인정보 유출",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210114"
+  }
+ ],
+ "target_text": "이동약자를 위한 시설 접근성 정보 플랫폼 계단뿌셔클럽의 일부 회원(기사 기재).",
+ "title": "계단뿌셔클럽 외부 해킹으로 일부 회원 개인정보 유출",
+ "updated_at": "2026-12-10T01:34:32Z"
+}

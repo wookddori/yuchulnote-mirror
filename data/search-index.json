@@ -2,6 +2,24 @@
  "items": [
   {
    "keywords": [
+    "극동대학교"
+   ],
+   "org_name": "극동대학교",
+   "sector": "education",
+   "slug": "2026-12-10-xab919522",
+   "title": "극동대학교 학생역량강화시스템 해킹 및 개인정보 유출 정황"
+  },
+  {
+   "keywords": [
+    "순천제일대학교"
+   ],
+   "org_name": "순천제일대학교",
+   "sector": "education",
+   "slug": "2026-12-09-xe32c9ad1",
+   "title": "순천제일대학교 회계시스템 교직원 개인정보 유출"
+  },
+  {
+   "keywords": [
     "머니박스레밋(MoneyBox",
     "Remit)"
    ],
@@ -9,6 +27,15 @@
    "sector": "finance",
    "slug": "2026-12-09-xc6b5c7f7",
    "title": "머니박스레밋 해킹으로 운영자금 무단 이체 및 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "계단뿌셔클럽"
+   ],
+   "org_name": "계단뿌셔클럽",
+   "sector": "it",
+   "slug": "2026-12-09-xa931c15f",
+   "title": "계단뿌셔클럽 외부 해킹으로 일부 회원 개인정보 유출"
   },
   {
    "keywords": [
@@ -30,12 +57,39 @@
   },
   {
    "keywords": [
+    "링크(LYNK)"
+   ],
+   "org_name": "링크(LYNK)",
+   "sector": "it",
+   "slug": "2026-12-09-x81b9ed1d",
+   "title": "POS 솔루션 업체 링크 해킹으로 가맹점·매장 회원 정보 유출"
+  },
+  {
+   "keywords": [
     "미트박스글로벌"
    ],
    "org_name": "미트박스글로벌",
    "sector": "service",
    "slug": "2026-12-09-x7dfaf756",
    "title": "미트박스글로벌 외부 해킹으로 고객 개인정보 유출"
+  },
+  {
+   "keywords": [
+    "웅진프리드라이프"
+   ],
+   "org_name": "웅진프리드라이프",
+   "sector": "service",
+   "slug": "2026-12-09-x3dbe7a90",
+   "title": "웅진프리드라이프 정보시스템 외부 비정상 접근 확인 및 개인정보 유출 가능성 안내"
+  },
+  {
+   "keywords": [
+    "서울과학기술대학교"
+   ],
+   "org_name": "서울과학기술대학교",
+   "sector": "education",
+   "slug": "2026-12-09-x119e644c",
+   "title": "서울과기대 교직원용 통합정보시스템 해킹으로 학생 996명 개인정보 유출"
   },
   {
    "keywords": [

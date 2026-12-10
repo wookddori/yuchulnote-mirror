@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "웅진프리드라이프는 12월 7일 정보시스템에 대한 비정상적인 외부 접근 정황을 확인했고, 12월 9일 홈페이지 공지로 개인정보 유출 가능성을 안내했다. 개인정보 실제 유출 여부와 피해 규모는 확인되지 않았다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-07",
+   "date_text": "12.07",
+   "label": "외부에서 정보시스템에 비정상적으로 접근한 정황 확인, 접근 경로 차단"
+  },
+  {
+   "date_iso": "2026-12-09",
+   "date_text": "12.09",
+   "label": "홈페이지 공지 및 전체 고객 대상 안내 문자 발송, KISA 신고"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": null,
+ "leaked_items_text": null,
+ "notices": [],
+ "org_name": "웅진프리드라이프",
+ "reported_date": "2026-12-09",
+ "response_text": "접근 경로를 즉시 차단하고 긴급 보안조치를 실시했으며, 재해복구시스템(DR)을 활용해 시스템 복구 작업을 진행했다. 한국인터넷진흥원(KISA)에 신고했고 개인정보보호위원회 신고 절차를 진행 중이며, 전문기관과 함께 경위와 피해 범위를 조사 중이다. 12월 9일 전체 고객에게 안내 문자를 발송하고 홈페이지와 이메일로도 알렸으며, 상조계약 변경이나 해약환급금 지급을 명목으로 한 개인정보·송금 요구에 유의하도록 안내했다 (기사 기재).",
+ "scale_short": "유출 규모 미공개",
+ "scale_text": "유출 규모는 공개되지 않았다. 참고로 공정거래위원회가 국회에 제출한 자료상 올해 4월 기준 웅진프리드라이프 가입자는 약 257만명이다 (기사 기재).",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-09-x3dbe7a90",
+ "sources": [
+  {
+   "publisher": "www.sedaily.com",
+   "title": "프리드라이프 “ 개인정보 유출 의심 정황 확인”",
+   "url": "https://www.sedaily.com/article/20124865"
+  },
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "웅진그룹 계열사 잇단 해킹…웅진프리드라이프 침해사고 발생, 개인정보 유출 조사",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210113"
+  },
+  {
+   "publisher": "www.etoday.co.kr",
+   "title": "웅진프리드라이프, 개인정보 유출 의심 정황…전 고객에 문자",
+   "url": "https://www.etoday.co.kr/news/view/2658967"
+  },
+  {
+   "publisher": "www.newspim.com",
+   "title": "웅진프리드라이프, 외부 비정상 접근 확인…\" 개인정보 유출 여부 조사 ...",
+   "url": "https://www.newspim.com/news/view/20261209001156"
+  },
+  {
+   "publisher": "www.newsis.com",
+   "title": "웅진프리드라이프, 외부 침해…\" 정보 유출 조사\"",
+   "url": "https://www.newsis.com/view/NISX20261209_0003902537"
+  }
+ ],
+ "target_text": "웅진프리드라이프 정보시스템이며, 피해 예방 안내는 전체 고객을 대상으로 했다. 구체적인 공격 수법, 최초 침투 시점, 피해 시스템은 공개되지 않았다 (기사 기재).",
+ "title": "웅진프리드라이프 정보시스템 외부 비정상 접근 확인 및 개인정보 유출 가능성 안내",
+ "updated_at": "2026-12-10T01:34:32Z"
+}

@@ -1,0 +1,39 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "서울과학기술대학교는 교직원용 통합정보시스템이 해킹된 것으로 파악했으며, 지난 4일 학생 996명의 개인정보가 유출됐다(기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "학생 996명 개인정보 유출 발생"
+  },
+  {
+   "date_iso": "2026-12-09",
+   "date_text": "12.09",
+   "label": "대학가 보도 및 학교 측 통지·사과문 공지"
+  }
+ ],
+ "investigating": false,
+ "leaked_items_short": "주민번호·학번·계좌번호·학점·장학 이력 등",
+ "leaked_items_text": "주민등록번호, 학번, 주소, 전화번호, 이메일 주소, 계좌번호, 학과·전공, 학점, 장학 이력, 지도교수 정보, 입학전형명이 유출된 것으로 파악됐다(기사 기재).",
+ "notices": [],
+ "org_name": "서울과학기술대학교",
+ "reported_date": "2026-12-09",
+ "response_text": "학교 측은 공격자 IP 및 관련 계정 차단 등 긴급 조치를 시행했고, 교육부와 개인정보보호위원회에 신고했으며, 통지 및 사과문을 공지했다(기사 기재).",
+ "scale_short": "학생 996명",
+ "scale_text": "학생 996명의 개인정보가 유출됐다(기사 기재).",
+ "sector": "education",
+ "sector_tags": [],
+ "slug": "2026-12-09-x119e644c",
+ "sources": [
+  {
+   "publisher": "news.tf.co.kr",
+   "title": "[단독] 서울과기대도 뚫렸다…학생 996명 개인정보 유출",
+   "url": "https://news.tf.co.kr/read/life/2399125.htm"
+  }
+ ],
+ "target_text": "서울과학기술대학교 학생 996명(기사 기재).",
+ "title": "서울과기대 교직원용 통합정보시스템 해킹으로 학생 996명 개인정보 유출",
+ "updated_at": "2026-12-10T01:34:33Z"
+}
