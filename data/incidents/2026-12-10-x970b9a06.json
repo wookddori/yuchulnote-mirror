@@ -1,0 +1,59 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "롯데온은 12월 5일 오전 10시께 외부에서 비정상적으로 시스템을 호출하는 방식의 불법 로그인을 확인했으며, 이 과정에서 회원 개인정보가 유출됐다고 10일 공지했다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-05",
+   "date_text": "12.05",
+   "label": "롯데온, 외부의 비정상적 시스템 호출 방식 불법 로그인 확인"
+  },
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "롯데온, 개인정보 유출 사실 공지 및 피해 고객 개별 통지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·연락처·환불계좌·배송지·공동현관 비밀번호 등",
+ "leaked_items_text": "유출 가능성이 있는 항목은 회원번호, 이름, 아이디, 휴대전화번호, 이메일, 생년월일, 성별, 환불계좌, 배송지 주소와 연락처, 공동현관 비밀번호, 주문상품 내역이다. 롯데온은 기술적 한계로 고객별 실제 유출 항목을 가려내기 어려워 유출 가능성이 있는 항목을 모두 공개했다고 밝혔다 (기사 기재).",
+ "notices": [],
+ "org_name": "롯데온(롯데쇼핑)",
+ "reported_date": "2026-12-10",
+ "response_text": "롯데온은 인지 직후 공격에 사용된 IP와 침입 경로를 차단했고, 한국인터넷진흥원(KISA)과 개인정보보호위원회에 신고하고 경찰 수사를 의뢰했다. 피해 고객에게 개별 통지를 마쳤으며, 보안 취약점 전수 점검, 시스템 보완, 실시간 보안관제 강화를 계획하고 있다 (기사 기재).",
+ "scale_short": "개인회원 약 714만명",
+ "scale_text": "개인회원 약 714만명이며, 이 중 378만명은 연계정보(CI)와 함께 다른 회원정보도 노출됐고 336만명은 CI만 유출된 것으로 파악됐다 (기사 기재).",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-10-x970b9a06",
+ "sources": [
+  {
+   "publisher": "www.ebn.co.kr",
+   "title": "롯데온마저…해킹에 회원 714만명 정보 털렸다",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734369"
+  },
+  {
+   "publisher": "digitalchosun.dizzo.com",
+   "title": "롯데온, 고객 714만명 개인정보 유출 …공동현관 비밀번호도 포함",
+   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080152.html"
+  },
+  {
+   "publisher": "www.donga.com",
+   "title": "롯데온, 714만명 고객 정보 유출 …배송주소-현관 비번까지 털려",
+   "url": "https://www.donga.com/news/Economy/article/all/20261210/135177684/1"
+  },
+  {
+   "publisher": "weekly.chosun.com",
+   "title": "또 털린 내 개인정보 …이번엔 롯데온 714만명, 환불계좌까지 유출 가능...",
+   "url": "https://weekly.chosun.com/news/articleView.html?idxno=60608"
+  },
+  {
+   "publisher": "www.whitepaper.co.kr",
+   "title": "롯데온, 714만명 개인정보 유출 확인···경찰 수사 의뢰",
+   "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269658"
+  }
+ ],
+ "target_text": "롯데쇼핑의 이커머스 플랫폼 롯데온 개인회원 약 714만명 (기사 기재).",
+ "title": "롯데온 불법 로그인으로 회원 약 714만명 개인정보 유출",
+ "updated_at": "2026-12-11T00:41:00Z"
+}

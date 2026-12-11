@@ -1,0 +1,44 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "점포라인은 12월 4일 서버 장애 점검 과정에서 외부 침입과 데이터베이스 암호화 피해를 확인했고, 12월 8일 홈페이지를 통해 침해사고 및 개인정보 유출 가능성을 공지했다. 실제 유출 여부는 확정되지 않았다 (기사 기재).",
+ "events": [
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "서버 장애 점검 중 외부 침입 및 DB 암호화 확인"
+  },
+  {
+   "date_iso": "2026-12-08",
+   "date_text": "12.08",
+   "label": "홈페이지에 침해사고 및 개인정보 유출 가능성 공지"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·아이디·연락처·이메일 등 7개 항목, 중개사 6개 항목 추가",
+ "leaked_items_text": "공통 항목은 이름, 아이디, 비밀번호(암호화), 휴대전화번호, 이메일, 닉네임, 회원분류정보이며, 개업공인중개사 추가 항목은 중개사무소명, 소재지, 대표자명, 대표전화번호, 사업자등록번호, 직책이다. 모두 유출 가능성이 있는 항목이다 (기사 기재).",
+ "notices": [],
+ "org_name": "점포라인",
+ "reported_date": "2026-12-10",
+ "response_text": "점포라인은 침해 경로를 차단하고 백업 데이터베이스를 활용한 시스템 복구와 보안 점검을 진행했다. 향후 조사에서 실제 유출이 확정되면 대상자에게 개별 재통지할 예정이다 (기사 기재).",
+ "scale_short": "규모 미공개",
+ "scale_text": "잠재적 유출 가능 대상 회원 및 개업공인중개사 규모는 공지문에 기재되지 않았다 (기사 기재).",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-10-x3eae8195",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126"
+  },
+  {
+   "publisher": "www.nbntv.co.kr",
+   "title": "점포라인, DB 서버 침해로 이름·아이디·중개사 정보 유출 가능성",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028714"
+  }
+ ],
+ "target_text": "상가·점포 매매, 임대차, 권리금 거래, 창업 정보를 제공하는 플랫폼 점포라인의 일반 회원 및 개업공인중개사 회원 (기사 기재).",
+ "title": "점포라인, 외부 침입으로 DB 암호화 및 개인정보 유출 가능성 공지",
+ "updated_at": "2026-12-11T00:40:58Z"
+}
