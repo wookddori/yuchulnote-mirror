@@ -1,0 +1,49 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "와플랫이 11월 27일 공식 홈페이지에 게시한 안내문에 따르면, 11월 24일 오후 8시 57분경부터 25일 오전 3시 8분경까지 약 6시간 동안 공격이 이뤄졌고 공격자는 관리자 시스템 일부 API의 접근통제 취약점을 악용해 관리자와 이용자 정보를 수집했다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-11-24",
+   "date_text": "11.24",
+   "label": "오후 8시 57분경 관리자 시스템 API 대상 공격 시작"
+  },
+  {
+   "date_iso": "2026-11-25",
+   "date_text": "11.25",
+   "label": "오전 1시 27분 보안관제센터 연락으로 인지, 오전 3시 8분경 공격 종료"
+  },
+  {
+   "date_iso": "2026-11-25",
+   "date_text": "11.25",
+   "label": "KISA와 개인정보보호위원회에 신고"
+  },
+  {
+   "date_iso": "2026-11-27",
+   "date_text": "11.27",
+   "label": "공식 홈페이지에 개인정보 유출 안내문 게시"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "이름·연락처·주소·생년월일 등 10개 항목",
+ "leaked_items_text": "유출 가능 항목은 이름, 휴대전화번호, 주소, 생년월일, 성별, 해시 처리된 비밀번호, 회원번호, 소속기관, 휴대전화 모델명, 외부 서비스 ID 등 10개 항목이다. (기사 기재)",
+ "notices": [],
+ "org_name": "엔에이치엔와플랫(NHN와플랫)",
+ "reported_date": "2026-12-11",
+ "response_text": "공격에 사용된 IP 주소와 해당 API를 차단하고 관련 서비스를 일시 중단했으며, 인증 없이 호출할 수 있는 API를 점검했다. 사고를 인지한 25일 KISA와 개인정보보호위원회에 신고하고 피해자에게 개별 유출 통지를 진행했다. (기사 기재)",
+ "scale_short": "피해 인원 미공개",
+ "scale_text": "전체 피해 인원은 공개되지 않았다. (기사 기재)",
+ "sector": "it",
+ "sector_tags": [],
+ "slug": "2026-12-11-xd46dacdb",
+ "sources": [
+  {
+   "publisher": "www.dailysecu.com",
+   "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166"
+  }
+ ],
+ "target_text": "NHN의 시니어케어 전문 자회사 엔에이치엔와플랫이 운영하는 AI 기반 노인 돌봄 서비스의 관리자 시스템이다. (기사 기재)",
+ "title": "엔에이치엔와플랫 관리자 시스템 API 접근통제 취약점 악용 해킹으로 개인정보 유출",
+ "updated_at": "2026-12-12T05:04:54Z"
+}

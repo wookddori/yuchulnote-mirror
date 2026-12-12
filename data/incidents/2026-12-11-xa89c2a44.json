@@ -1,0 +1,69 @@
+{
+ "category": "hacking",
+ "confirmed_date": null,
+ "confirmed_text": "BGF리테일은 10일 오후 6시께 외부 전문기관의 포렌식 분석을 통해 고객센터에 문의한 일부 고객의 개인정보가 외부의 비정상적인 접근으로 유출된 사실을 확인했고, 11일 홈페이지 공지로 밝혔다. 유출 추정 시점은 2일이다. (기사 기재)",
+ "events": [
+  {
+   "date_iso": "2026-12-02",
+   "date_text": "12.02",
+   "label": "개인정보 유출 추정 시점"
+  },
+  {
+   "date_iso": "2026-12-04",
+   "date_text": "12.04",
+   "label": "신원 미상의 외부 IP 침입 인지, 한국인터넷진흥원 신고(일부 기사 기재)"
+  },
+  {
+   "date_iso": "2026-12-10",
+   "date_text": "12.10",
+   "label": "외부 전문기관 포렌식 분석으로 개인정보 유출 확인"
+  },
+  {
+   "date_iso": "2026-12-11",
+   "date_text": "12.11",
+   "label": "홈페이지 공지로 유출 사실 공개, 개인정보보호위원회 등 관계기관 신고 절차 진행"
+  }
+ ],
+ "investigating": true,
+ "leaked_items_short": "성명, 휴대전화번호, 이메일",
+ "leaked_items_text": "성명 330건, 휴대전화번호 44건, 이메일 156건이며, 이 중 성명만 단독으로 유출된 사례는 316건이다. (기사 기재)",
+ "notices": [],
+ "org_name": "BGF리테일(CU)",
+ "reported_date": "2026-12-11",
+ "response_text": "BGF리테일은 비정상적인 접근을 인지한 후 침해 경로를 차단하고 해당 고객센터 시스템의 가동을 중단했다. 개인정보보호위원회와 한국인터넷진흥원 등 관계기관에 신고 절차를 진행했으며, 외부 보안 전문기관과 유출 경위와 피해 범위를 조사하고 있다. 추가 유출 사실을 확인하면 공지하겠다고 밝혔다. (기사 기재)",
+ "scale_short": "497건",
+ "scale_text": "현재까지 확인된 전체 유출 건수는 497건이다. 중복 항목이 있어 전체 건수와 항목별 건수에 차이가 있다. (기사 기재)",
+ "sector": "service",
+ "sector_tags": [],
+ "slug": "2026-12-11-xa89c2a44",
+ "sources": [
+  {
+   "publisher": "www.wolyo.co.kr",
+   "title": "편의점 CU도 개인정보 유출 ...고객센터 이용 고객 성명·연락처 등 497건",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322028"
+  },
+  {
+   "publisher": "www.newsquest.co.kr",
+   "title": "CU 고객센터 서버 뚫렸다…BGF리테일, 이름·연락처 등 개인정보 497건 해...",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306997"
+  },
+  {
+   "publisher": "biz.heraldcorp.com",
+   "title": "CU 고객센터 해킹…이름·전화번호 등 개인정보 500여건 유출",
+   "url": "https://biz.heraldcorp.com/article/10967199"
+  },
+  {
+   "publisher": "digitalchosun.dizzo.com",
+   "title": "CU 고객센터서 개인정보 497건 유출 …이름·연락처 등 포함",
+   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180162.html"
+  },
+  {
+   "publisher": "www.ttlnews.com",
+   "title": "생크림빵 식중독균 검출 이어 고객 정보 497건 유출 ... CU 잇단 사고",
+   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171853"
+  }
+ ],
+ "target_text": "CU 고객센터에 문의한 일부 고객이며, CU 멤버십 회원정보를 관리하는 별도 시스템에서는 유출이 발생하지 않았다고 회사는 설명했다. (기사 기재)",
+ "title": "BGF리테일 CU 고객센터 시스템 해킹으로 고객 개인정보 497건 유출",
+ "updated_at": "2026-12-12T05:04:55Z"
+}
